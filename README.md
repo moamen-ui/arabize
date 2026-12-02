@@ -15,4 +15,4 @@ I use AI tools to help me prepare and check the work. I read and test every chan
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | Open |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | Open |
 | [suroi](https://github.com/HasangerGames/suroi) | Arabic translation | [#538](https://github.com/HasangerGames/suroi/pull/538) | Open |
-| [ToolJet](https://github.com/ToolJet/ToolJet) | Arabic translation | in progress (issue [#4517](https://github.com/ToolJet/ToolJet/issues/4517)) | Planned |
+| [ToolJet](https://github.com/ToolJet/ToolJet) | Arabic translation | [#19391](https://github.com/ToolJet/ToolJet/pull/19391) | Open |
