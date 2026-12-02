@@ -11,7 +11,7 @@ I use AI tools to help me prepare and check the work. I read and test every chan
 | Project | What | PR | Status |
 |---|---|---|---|
 | [docmd](https://github.com/docmd-io/docmd) | Arabic UI translation | [#316](https://github.com/docmd-io/docmd/pull/316) | Merged |
-| [docmd](https://github.com/docmd-io/docmd) | Arabic README | [#317](https://github.com/docmd-io/docmd/pull/317) | Open |
+| [docmd](https://github.com/docmd-io/docmd) | Arabic README | [#317](https://github.com/docmd-io/docmd/pull/317) | Merged |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | Open |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | Open |
 | [suroi](https://github.com/HasangerGames/suroi) | Arabic translation | [#538](https://github.com/HasangerGames/suroi/pull/538) | Open |
