@@ -4,7 +4,7 @@ A list of my contributions that bring open source projects to Arabic: translatio
 
 If your project wants an Arabic translation and you are a maintainer, open an issue here or on your own repo and I will have a look.
 
-I use AI tools to help prepare the translations and code. I say so in every pull request. Most translations have not yet been reviewed by other native speakers, so corrections are welcome.
+I use AI tools to help prepare the translations and code. I say so in every pull request. Corrections are welcome.
 
 ## Contributions
 
