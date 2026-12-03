@@ -148,5 +148,10 @@
   "repo": "mdx-editor/editor",
   "pr": 1006,
   "what": "RTL fixes: toolbar and popups direction, table cells, code block"
+ },
+ {
+  "repo": "webclipper/web-clipper",
+  "pr": 1371,
+  "what": "Arabic translation"
  }
 ]
