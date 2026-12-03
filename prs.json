@@ -73,5 +73,10 @@
   "repo": "getmaxun/maxun",
   "pr": 1327,
   "what": "Arabic translation"
+ },
+ {
+  "repo": "MetaCubeX/metacubexd",
+  "pr": 2297,
+  "what": "Arabic translation"
  }
 ]
