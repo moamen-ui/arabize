@@ -8,7 +8,7 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 
 ## Contributions
 
-41 pull requests, 5 merged.
+42 pull requests, 5 merged.
 
 | Project | What | PR | Status |
 |---|---|---|---|
@@ -53,3 +53,4 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 | [jadx](https://github.com/skylot/jadx) | Arabic translation (539 keys) | [#3121](https://github.com/skylot/jadx/pull/3121) | Open |
 | [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | Arabic translation (1502 strings) | [#4885](https://github.com/dgtlmoon/changedetection.io/pull/4885) | Open |
 | [decap-cms](https://github.com/decaporg/decap-cms) | Arabic translation (289 keys) | [#8115](https://github.com/decaporg/decap-cms/pull/8115) | Open |
+| [massCode](https://github.com/massCodeIO/massCode) | Arabic translation (2312 keys) | [#1013](https://github.com/massCodeIO/massCode/pull/1013) | Open |

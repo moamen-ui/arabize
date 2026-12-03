@@ -203,5 +203,10 @@
   "repo": "decaporg/decap-cms",
   "pr": 8115,
   "what": "Arabic translation (289 keys)"
+ },
+ {
+  "repo": "massCodeIO/massCode",
+  "pr": 1013,
+  "what": "Arabic translation (2312 keys)"
  }
 ]
