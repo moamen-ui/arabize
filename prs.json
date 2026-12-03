@@ -198,5 +198,10 @@
   "repo": "dgtlmoon/changedetection.io",
   "pr": 4885,
   "what": "Arabic translation (1502 strings)"
+ },
+ {
+  "repo": "decaporg/decap-cms",
+  "pr": 8115,
+  "what": "Arabic translation (289 keys)"
  }
 ]
