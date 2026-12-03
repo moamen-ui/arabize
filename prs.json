@@ -173,5 +173,10 @@
   "repo": "scriptscat/scriptcat",
   "pr": 1879,
   "what": "Arabic translation"
+ },
+ {
+  "repo": "imfing/hextra",
+  "pr": 1074,
+  "what": "Arabic translation"
  }
 ]
