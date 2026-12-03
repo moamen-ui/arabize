@@ -188,5 +188,10 @@
   "repo": "Mailu/Mailu",
   "pr": 4257,
   "what": "Arabic admin translation"
+ },
+ {
+  "repo": "skylot/jadx",
+  "pr": 3121,
+  "what": "Arabic translation (539 keys)"
  }
 ]
