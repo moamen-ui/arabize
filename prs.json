@@ -68,5 +68,10 @@
   "repo": "docmd-io/docmd",
   "pr": 319,
   "what": "Fix RTL dir attribute escaping (RTL did not work on pages)"
+ },
+ {
+  "repo": "getmaxun/maxun",
+  "pr": 1327,
+  "what": "Arabic translation"
  }
 ]
