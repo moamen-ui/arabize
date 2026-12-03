@@ -58,5 +58,10 @@
   "repo": "dyad-sh/dyad",
   "pr": 5117,
   "what": "Arabic translation"
+ },
+ {
+  "repo": "docmd-io/docmd",
+  "pr": 318,
+  "what": "CSS logical properties and Arabic font for RTL"
  }
 ]
