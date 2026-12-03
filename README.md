@@ -8,7 +8,7 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 
 ## Contributions
 
-14 pull requests, 2 merged.
+12 pull requests, 2 merged.
 
 | Project | What | PR | Status |
 |---|---|---|---|
@@ -24,5 +24,3 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 | [plane](https://github.com/makeplane/plane) | Arabic translation | [#10473](https://github.com/makeplane/plane/pull/10473) | Open |
 | [bytebase](https://github.com/bytebase/bytebase) | Arabic translation | [#22329](https://github.com/bytebase/bytebase/pull/22329) | Open |
 | [dyad](https://github.com/dyad-sh/dyad) | Arabic translation | [#5117](https://github.com/dyad-sh/dyad/pull/5117) | Open |
-| [React95](https://github.com/React95/React95) | Fix exported types (not Arabic related) | [#638](https://github.com/React95/React95/pull/638) | Open |
-| [docs](https://github.com/suitenumerique/docs) | Docs fix (not Arabic related) | [#3110](https://github.com/suitenumerique/docs/pull/3110) | Open |
