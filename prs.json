@@ -108,5 +108,10 @@
   "repo": "farridav/django-jazzmin",
   "pr": 705,
   "what": "Arabic translation"
+ },
+ {
+  "repo": "Vanessa219/vditor",
+  "pr": 1954,
+  "what": "Arabic translation"
  }
 ]
