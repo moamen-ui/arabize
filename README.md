@@ -8,7 +8,7 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 
 ## Contributions
 
-24 pull requests, 2 merged.
+25 pull requests, 2 merged.
 
 | Project | What | PR | Status |
 |---|---|---|---|
@@ -36,3 +36,4 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 | [django-jazzmin](https://github.com/farridav/django-jazzmin) | Arabic translation | [#705](https://github.com/farridav/django-jazzmin/pull/705) | Open |
 | [vditor](https://github.com/Vanessa219/vditor) | Arabic translation | [#1954](https://github.com/Vanessa219/vditor/pull/1954) | Open |
 | [PicGo](https://github.com/Molunerfinn/PicGo) | Arabic translation | [#1470](https://github.com/Molunerfinn/PicGo/pull/1470) | Open |
+| [canvas-editor](https://github.com/Hufe921/canvas-editor) | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Open |
