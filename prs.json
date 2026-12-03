@@ -78,5 +78,10 @@
   "repo": "MetaCubeX/metacubexd",
   "pr": 2297,
   "what": "Arabic translation"
+ },
+ {
+  "repo": "amir20/dozzle",
+  "pr": 5782,
+  "what": "Arabic translation with CLDR plural rule"
  }
 ]

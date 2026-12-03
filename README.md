@@ -8,7 +8,7 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 
 ## Contributions
 
-16 pull requests, 2 merged.
+17 pull requests, 2 merged.
 
 | Project | What | PR | Status |
 |---|---|---|---|
@@ -28,3 +28,4 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 | [docmd](https://github.com/docmd-io/docmd) | Fix RTL dir attribute escaping (RTL did not work on pages) | [#319](https://github.com/docmd-io/docmd/pull/319) | Open |
 | [maxun](https://github.com/getmaxun/maxun) | Arabic translation | [#1327](https://github.com/getmaxun/maxun/pull/1327) | Open |
 | [metacubexd](https://github.com/MetaCubeX/metacubexd) | Arabic translation | [#2297](https://github.com/MetaCubeX/metacubexd/pull/2297) | Open |
+| [dozzle](https://github.com/amir20/dozzle) | Arabic translation with CLDR plural rule | [#5782](https://github.com/amir20/dozzle/pull/5782) | Open |
