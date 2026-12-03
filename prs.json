@@ -138,5 +138,10 @@
   "repo": "Molunerfinn/PicGo",
   "pr": 1471,
   "what": "RTL layout support (logical utilities, dir and lang, Arabic font)"
+ },
+ {
+  "repo": "ChurchCRM/CRM",
+  "pr": 12437,
+  "what": "RTL setup wizard (dir and isRTL stylesheet, lang follows the page locale)"
  }
 ]

@@ -8,7 +8,7 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 
 ## Contributions
 
-28 pull requests, 3 merged.
+29 pull requests, 4 merged.
 
 | Project | What | PR | Status |
 |---|---|---|---|
@@ -28,7 +28,7 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 | [docmd](https://github.com/docmd-io/docmd) | Fix RTL dir attribute escaping (RTL did not work on pages) | [#319](https://github.com/docmd-io/docmd/pull/319) | Open |
 | [maxun](https://github.com/getmaxun/maxun) | Arabic translation | [#1327](https://github.com/getmaxun/maxun/pull/1327) | Open |
 | [metacubexd](https://github.com/MetaCubeX/metacubexd) | Arabic translation | [#2297](https://github.com/MetaCubeX/metacubexd/pull/2297) | Open |
-| [dozzle](https://github.com/amir20/dozzle) | Arabic translation with CLDR plural rule | [#5782](https://github.com/amir20/dozzle/pull/5782) | Open |
+| [dozzle](https://github.com/amir20/dozzle) | Arabic translation with CLDR plural rule | [#5782](https://github.com/amir20/dozzle/pull/5782) | Merged |
 | [vscode-project-manager](https://github.com/alefragnani/vscode-project-manager) | Arabic localization | [#1011](https://github.com/alefragnani/vscode-project-manager/pull/1011) | Open |
 | [editor](https://github.com/mdx-editor/editor) | Arabic translation | [#1005](https://github.com/mdx-editor/editor/pull/1005) | Open |
 | [kener](https://github.com/rajnandan1/kener) | Arabic translation and count-format fixes | [#960](https://github.com/rajnandan1/kener/pull/960) | Open |
@@ -36,7 +36,8 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 | [django-jazzmin](https://github.com/farridav/django-jazzmin) | Arabic translation | [#705](https://github.com/farridav/django-jazzmin/pull/705) | Open |
 | [vditor](https://github.com/Vanessa219/vditor) | Arabic translation | [#1954](https://github.com/Vanessa219/vditor/pull/1954) | Open |
 | [PicGo](https://github.com/Molunerfinn/PicGo) | Arabic translation | [#1470](https://github.com/Molunerfinn/PicGo/pull/1470) | Merged |
-| [canvas-editor](https://github.com/Hufe921/canvas-editor) | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Open |
+| [canvas-editor](https://github.com/Hufe921/canvas-editor) | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [cat-catch](https://github.com/xifangczy/cat-catch) | Arabic translation | [#1121](https://github.com/xifangczy/cat-catch/pull/1121) | Open |
 | [SingleFile](https://github.com/gildas-lormeau/SingleFile) | Arabic translation | [#2094](https://github.com/gildas-lormeau/SingleFile/pull/2094) | Open |
 | [PicGo](https://github.com/Molunerfinn/PicGo) | RTL layout support (logical utilities, dir and lang, Arabic font) | [#1471](https://github.com/Molunerfinn/PicGo/pull/1471) | Open |
+| [CRM](https://github.com/ChurchCRM/CRM) | RTL setup wizard (dir and isRTL stylesheet, lang follows the page locale) | [#12437](https://github.com/ChurchCRM/CRM/pull/12437) | Open |
