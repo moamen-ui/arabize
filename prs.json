@@ -103,5 +103,10 @@
   "repo": "frappe/datatable",
   "pr": 275,
   "what": "Arabic translation"
+ },
+ {
+  "repo": "farridav/django-jazzmin",
+  "pr": 705,
+  "what": "Arabic translation"
  }
 ]
