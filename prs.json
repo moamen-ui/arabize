@@ -1,0 +1,16 @@
+[
+ {"repo":"docmd-io/docmd","pr":316,"what":"Arabic UI translation"},
+ {"repo":"docmd-io/docmd","pr":317,"what":"Arabic README"},
+ {"repo":"MohammadYounes/rtlcss","pr":376,"what":"Fix RTL flipping inside at-rules"},
+ {"repo":"generaltranslation/paraglide-js","pr":934,"what":"Fix text direction for script subtags (RTL)"},
+ {"repo":"HasangerGames/suroi","pr":538,"what":"Arabic translation"},
+ {"repo":"ToolJet/ToolJet","pr":19391,"what":"Arabic translation"},
+ {"repo":"NatLibFi/Skosmos","pr":2148,"what":"Right-to-left text direction support"},
+ {"repo":"ghostfolio/ghostfolio","pr":8517,"what":"Arabic translation"},
+ {"repo":"srbhr/Resume-Matcher","pr":1106,"what":"Arabic translation"},
+ {"repo":"makeplane/plane","pr":10473,"what":"Arabic translation"},
+ {"repo":"bytebase/bytebase","pr":22329,"what":"Arabic translation"},
+ {"repo":"dyad-sh/dyad","pr":5117,"what":"Arabic translation"},
+ {"repo":"React95/React95","pr":638,"what":"Fix exported types (not Arabic related)"},
+ {"repo":"suitenumerique/docs","pr":3110,"what":"Docs fix (not Arabic related)"}
+]
