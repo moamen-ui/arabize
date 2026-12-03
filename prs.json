@@ -158,5 +158,10 @@
   "repo": "gdh1995/vimium-c",
   "pr": 1476,
   "what": "Arabic translation and README"
+ },
+ {
+  "repo": "dbgate/dbgate",
+  "pr": 1651,
+  "what": "Arabic translation (1601 keys)"
  }
 ]
