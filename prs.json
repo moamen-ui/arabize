@@ -1,1 +1,142 @@
-[{"repo":"docmd-io/docmd","pr":316,"what":"Arabic UI translation"},{"repo":"docmd-io/docmd","pr":317,"what":"Arabic README"},{"repo":"MohammadYounes/rtlcss","pr":376,"what":"Fix RTL flipping inside at-rules"},{"repo":"generaltranslation/paraglide-js","pr":934,"what":"Fix text direction for script subtags (RTL)"},{"repo":"HasangerGames/suroi","pr":538,"what":"Arabic translation"},{"repo":"ToolJet/ToolJet","pr":19391,"what":"Arabic translation"},{"repo":"NatLibFi/Skosmos","pr":2148,"what":"Right-to-left text direction support"},{"repo":"ghostfolio/ghostfolio","pr":8517,"what":"Arabic translation"},{"repo":"srbhr/Resume-Matcher","pr":1106,"what":"Arabic translation"},{"repo":"makeplane/plane","pr":10473,"what":"Arabic translation"},{"repo":"bytebase/bytebase","pr":22329,"what":"Arabic translation"},{"repo":"dyad-sh/dyad","pr":5117,"what":"Arabic translation"},{"repo":"docmd-io/docmd","pr":318,"what":"CSS logical properties and Arabic font for RTL"},{"repo":"docmd-io/docmd","pr":319,"what":"Fix RTL dir attribute escaping (RTL did not work on pages)"},{"repo":"getmaxun/maxun","pr":1327,"what":"Arabic translation"},{"repo":"MetaCubeX/metacubexd","pr":2297,"what":"Arabic translation"},{"repo":"amir20/dozzle","pr":5782,"what":"Arabic translation with CLDR plural rule"},{"repo":"alefragnani/vscode-project-manager","pr":1011,"what":"Arabic localization"},{"repo":"mdx-editor/editor","pr":1005,"what":"Arabic translation"},{"repo":"rajnandan1/kener","pr":960,"what":"Arabic translation and count-format fixes"},{"repo":"frappe/datatable","pr":275,"what":"Arabic translation"},{"repo":"farridav/django-jazzmin","pr":705,"what":"Arabic translation"},{"repo":"Vanessa219/vditor","pr":1954,"what":"Arabic translation"},{"repo":"Molunerfinn/PicGo","pr":1470,"what":"Arabic translation"},{"repo":"Hufe921/canvas-editor","pr":1533,"what":"Arabic translation"},{"repo":"xifangczy/cat-catch","pr":1121,"what":"Arabic translation"},{"repo":"gildas-lormeau/SingleFile","pr":2094,"what":"Arabic translation"}]
+[
+ {
+  "repo": "docmd-io/docmd",
+  "pr": 316,
+  "what": "Arabic UI translation"
+ },
+ {
+  "repo": "docmd-io/docmd",
+  "pr": 317,
+  "what": "Arabic README"
+ },
+ {
+  "repo": "MohammadYounes/rtlcss",
+  "pr": 376,
+  "what": "Fix RTL flipping inside at-rules"
+ },
+ {
+  "repo": "generaltranslation/paraglide-js",
+  "pr": 934,
+  "what": "Fix text direction for script subtags (RTL)"
+ },
+ {
+  "repo": "HasangerGames/suroi",
+  "pr": 538,
+  "what": "Arabic translation"
+ },
+ {
+  "repo": "ToolJet/ToolJet",
+  "pr": 19391,
+  "what": "Arabic translation"
+ },
+ {
+  "repo": "NatLibFi/Skosmos",
+  "pr": 2148,
+  "what": "Right-to-left text direction support"
+ },
+ {
+  "repo": "ghostfolio/ghostfolio",
+  "pr": 8517,
+  "what": "Arabic translation"
+ },
+ {
+  "repo": "srbhr/Resume-Matcher",
+  "pr": 1106,
+  "what": "Arabic translation"
+ },
+ {
+  "repo": "makeplane/plane",
+  "pr": 10473,
+  "what": "Arabic translation"
+ },
+ {
+  "repo": "bytebase/bytebase",
+  "pr": 22329,
+  "what": "Arabic translation"
+ },
+ {
+  "repo": "dyad-sh/dyad",
+  "pr": 5117,
+  "what": "Arabic translation"
+ },
+ {
+  "repo": "docmd-io/docmd",
+  "pr": 318,
+  "what": "CSS logical properties and Arabic font for RTL"
+ },
+ {
+  "repo": "docmd-io/docmd",
+  "pr": 319,
+  "what": "Fix RTL dir attribute escaping (RTL did not work on pages)"
+ },
+ {
+  "repo": "getmaxun/maxun",
+  "pr": 1327,
+  "what": "Arabic translation"
+ },
+ {
+  "repo": "MetaCubeX/metacubexd",
+  "pr": 2297,
+  "what": "Arabic translation"
+ },
+ {
+  "repo": "amir20/dozzle",
+  "pr": 5782,
+  "what": "Arabic translation with CLDR plural rule"
+ },
+ {
+  "repo": "alefragnani/vscode-project-manager",
+  "pr": 1011,
+  "what": "Arabic localization"
+ },
+ {
+  "repo": "mdx-editor/editor",
+  "pr": 1005,
+  "what": "Arabic translation"
+ },
+ {
+  "repo": "rajnandan1/kener",
+  "pr": 960,
+  "what": "Arabic translation and count-format fixes"
+ },
+ {
+  "repo": "frappe/datatable",
+  "pr": 275,
+  "what": "Arabic translation"
+ },
+ {
+  "repo": "farridav/django-jazzmin",
+  "pr": 705,
+  "what": "Arabic translation"
+ },
+ {
+  "repo": "Vanessa219/vditor",
+  "pr": 1954,
+  "what": "Arabic translation"
+ },
+ {
+  "repo": "Molunerfinn/PicGo",
+  "pr": 1470,
+  "what": "Arabic translation"
+ },
+ {
+  "repo": "Hufe921/canvas-editor",
+  "pr": 1533,
+  "what": "Arabic translation"
+ },
+ {
+  "repo": "xifangczy/cat-catch",
+  "pr": 1121,
+  "what": "Arabic translation"
+ },
+ {
+  "repo": "gildas-lormeau/SingleFile",
+  "pr": 2094,
+  "what": "Arabic translation"
+ },
+ {
+  "repo": "Molunerfinn/PicGo",
+  "pr": 1471,
+  "what": "RTL layout support (logical utilities, dir and lang, Arabic font)"
+ }
+]

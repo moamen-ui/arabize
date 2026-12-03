@@ -8,7 +8,7 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 
 ## Contributions
 
-27 pull requests, 3 merged.
+28 pull requests, 3 merged.
 
 | Project | What | PR | Status |
 |---|---|---|---|
@@ -39,3 +39,4 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Open |
 | [cat-catch](https://github.com/xifangczy/cat-catch) | Arabic translation | [#1121](https://github.com/xifangczy/cat-catch/pull/1121) | Open |
 | [SingleFile](https://github.com/gildas-lormeau/SingleFile) | Arabic translation | [#2094](https://github.com/gildas-lormeau/SingleFile/pull/2094) | Open |
+| [PicGo](https://github.com/Molunerfinn/PicGo) | RTL layout support (logical utilities, dir and lang, Arabic font) | [#1471](https://github.com/Molunerfinn/PicGo/pull/1471) | Open |
