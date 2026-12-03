@@ -183,5 +183,10 @@
   "repo": "2dust/v2rayN",
   "pr": 10759,
   "what": "Arabic translation (623 keys)"
+ },
+ {
+  "repo": "Mailu/Mailu",
+  "pr": 4257,
+  "what": "Arabic admin translation"
  }
 ]
