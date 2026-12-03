@@ -8,7 +8,7 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 
 ## Contributions
 
-39 pull requests, 5 merged.
+40 pull requests, 5 merged.
 
 | Project | What | PR | Status |
 |---|---|---|---|
@@ -51,3 +51,4 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 | [v2rayN](https://github.com/2dust/v2rayN) | Arabic translation (623 keys) | [#10759](https://github.com/2dust/v2rayN/pull/10759) | Open |
 | [Mailu](https://github.com/Mailu/Mailu) | Arabic admin translation | [#4257](https://github.com/Mailu/Mailu/pull/4257) | Open |
 | [jadx](https://github.com/skylot/jadx) | Arabic translation (539 keys) | [#3121](https://github.com/skylot/jadx/pull/3121) | Open |
+| [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | Arabic translation (1502 strings) | [#4885](https://github.com/dgtlmoon/changedetection.io/pull/4885) | Open |

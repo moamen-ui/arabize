@@ -193,5 +193,10 @@
   "repo": "skylot/jadx",
   "pr": 3121,
   "what": "Arabic translation (539 keys)"
+ },
+ {
+  "repo": "dgtlmoon/changedetection.io",
+  "pr": 4885,
+  "what": "Arabic translation (1502 strings)"
  }
 ]
