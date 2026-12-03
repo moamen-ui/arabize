@@ -8,7 +8,7 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 
 ## Contributions
 
-29 pull requests, 4 merged.
+30 pull requests, 5 merged.
 
 | Project | What | PR | Status |
 |---|---|---|---|
@@ -33,7 +33,7 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 | [editor](https://github.com/mdx-editor/editor) | Arabic translation | [#1005](https://github.com/mdx-editor/editor/pull/1005) | Open |
 | [kener](https://github.com/rajnandan1/kener) | Arabic translation and count-format fixes | [#960](https://github.com/rajnandan1/kener/pull/960) | Open |
 | [datatable](https://github.com/frappe/datatable) | Arabic translation | [#275](https://github.com/frappe/datatable/pull/275) | Open |
-| [django-jazzmin](https://github.com/farridav/django-jazzmin) | Arabic translation | [#705](https://github.com/farridav/django-jazzmin/pull/705) | Open |
+| [django-jazzmin](https://github.com/farridav/django-jazzmin) | Arabic translation | [#705](https://github.com/farridav/django-jazzmin/pull/705) | Merged |
 | [vditor](https://github.com/Vanessa219/vditor) | Arabic translation | [#1954](https://github.com/Vanessa219/vditor/pull/1954) | Open |
 | [PicGo](https://github.com/Molunerfinn/PicGo) | Arabic translation | [#1470](https://github.com/Molunerfinn/PicGo/pull/1470) | Merged |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
@@ -41,3 +41,4 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 | [SingleFile](https://github.com/gildas-lormeau/SingleFile) | Arabic translation | [#2094](https://github.com/gildas-lormeau/SingleFile/pull/2094) | Open |
 | [PicGo](https://github.com/Molunerfinn/PicGo) | RTL layout support (logical utilities, dir and lang, Arabic font) | [#1471](https://github.com/Molunerfinn/PicGo/pull/1471) | Open |
 | [CRM](https://github.com/ChurchCRM/CRM) | RTL setup wizard (dir and isRTL stylesheet, lang follows the page locale) | [#12437](https://github.com/ChurchCRM/CRM/pull/12437) | Open |
+| [editor](https://github.com/mdx-editor/editor) | RTL fixes: toolbar and popups direction, table cells, code block | [#1006](https://github.com/mdx-editor/editor/pull/1006) | Open |

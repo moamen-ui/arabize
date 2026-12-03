@@ -143,5 +143,10 @@
   "repo": "ChurchCRM/CRM",
   "pr": 12437,
   "what": "RTL setup wizard (dir and isRTL stylesheet, lang follows the page locale)"
+ },
+ {
+  "repo": "mdx-editor/editor",
+  "pr": 1006,
+  "what": "RTL fixes: toolbar and popups direction, table cells, code block"
  }
 ]
