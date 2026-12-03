@@ -8,7 +8,7 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 
 ## Contributions
 
-34 pull requests, 5 merged.
+35 pull requests, 5 merged.
 
 | Project | What | PR | Status |
 |---|---|---|---|
@@ -46,3 +46,4 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 | [vimium-c](https://github.com/gdh1995/vimium-c) | Arabic translation and README | [#1476](https://github.com/gdh1995/vimium-c/pull/1476) | Open |
 | [dbgate](https://github.com/dbgate/dbgate) | Arabic translation (1601 keys) | [#1651](https://github.com/dbgate/dbgate/pull/1651) | Open |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Open |
+| [scriptcat](https://github.com/scriptscat/scriptcat) | Arabic translation | [#1879](https://github.com/scriptscat/scriptcat/pull/1879) | Open |

@@ -168,5 +168,10 @@
   "repo": "moonshine-software/moonshine",
   "pr": 2114,
   "what": "Arabic language files"
+ },
+ {
+  "repo": "scriptscat/scriptcat",
+  "pr": 1879,
+  "what": "Arabic translation"
  }
 ]
