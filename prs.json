@@ -178,5 +178,10 @@
   "repo": "imfing/hextra",
   "pr": 1074,
   "what": "Arabic translation"
+ },
+ {
+  "repo": "2dust/v2rayN",
+  "pr": 10759,
+  "what": "Arabic translation (623 keys)"
  }
 ]
