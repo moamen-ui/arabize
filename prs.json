@@ -208,5 +208,10 @@
   "repo": "massCodeIO/massCode",
   "pr": 1013,
   "what": "Arabic translation (2312 keys)"
+ },
+ {
+  "repo": "nocobase/nocobase",
+  "pr": 11854,
+  "what": "Arabic locale for v3 (language switcher, audit labels)"
  }
 ]
