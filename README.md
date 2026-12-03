@@ -8,7 +8,7 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 
 ## Contributions
 
-31 pull requests, 5 merged.
+32 pull requests, 5 merged.
 
 | Project | What | PR | Status |
 |---|---|---|---|
@@ -43,3 +43,4 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 | [CRM](https://github.com/ChurchCRM/CRM) | RTL setup wizard (dir and isRTL stylesheet, lang follows the page locale) | [#12437](https://github.com/ChurchCRM/CRM/pull/12437) | Open |
 | [editor](https://github.com/mdx-editor/editor) | RTL fixes: toolbar and popups direction, table cells, code block | [#1006](https://github.com/mdx-editor/editor/pull/1006) | Open |
 | [web-clipper](https://github.com/webclipper/web-clipper) | Arabic translation | [#1371](https://github.com/webclipper/web-clipper/pull/1371) | Open |
+| [vimium-c](https://github.com/gdh1995/vimium-c) | Arabic translation and README | [#1476](https://github.com/gdh1995/vimium-c/pull/1476) | Open |

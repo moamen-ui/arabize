@@ -153,5 +153,10 @@
   "repo": "webclipper/web-clipper",
   "pr": 1371,
   "what": "Arabic translation"
+ },
+ {
+  "repo": "gdh1995/vimium-c",
+  "pr": 1476,
+  "what": "Arabic translation and README"
  }
 ]
