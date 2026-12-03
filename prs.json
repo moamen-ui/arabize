@@ -98,5 +98,10 @@
   "repo": "rajnandan1/kener",
   "pr": 960,
   "what": "Arabic translation and count-format fixes"
+ },
+ {
+  "repo": "frappe/datatable",
+  "pr": 275,
+  "what": "Arabic translation"
  }
 ]
