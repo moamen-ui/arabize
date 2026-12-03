@@ -83,5 +83,10 @@
   "repo": "amir20/dozzle",
   "pr": 5782,
   "what": "Arabic translation with CLDR plural rule"
+ },
+ {
+  "repo": "alefragnani/vscode-project-manager",
+  "pr": 1011,
+  "what": "Arabic localization"
  }
 ]
