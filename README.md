@@ -8,7 +8,7 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 
 ## Contributions
 
-18 pull requests, 2 merged.
+20 pull requests, 2 merged.
 
 | Project | What | PR | Status |
 |---|---|---|---|
@@ -30,3 +30,5 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 | [metacubexd](https://github.com/MetaCubeX/metacubexd) | Arabic translation | [#2297](https://github.com/MetaCubeX/metacubexd/pull/2297) | Open |
 | [dozzle](https://github.com/amir20/dozzle) | Arabic translation with CLDR plural rule | [#5782](https://github.com/amir20/dozzle/pull/5782) | Open |
 | [vscode-project-manager](https://github.com/alefragnani/vscode-project-manager) | Arabic localization | [#1011](https://github.com/alefragnani/vscode-project-manager/pull/1011) | Open |
+| [editor](https://github.com/mdx-editor/editor) | Arabic translation | [#1005](https://github.com/mdx-editor/editor/pull/1005) | Open |
+| [kener](https://github.com/rajnandan1/kener) | Arabic translation and count-format fixes | [#960](https://github.com/rajnandan1/kener/pull/960) | Open |

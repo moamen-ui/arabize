@@ -88,5 +88,15 @@
   "repo": "alefragnani/vscode-project-manager",
   "pr": 1011,
   "what": "Arabic localization"
+ },
+ {
+  "repo": "mdx-editor/editor",
+  "pr": 1005,
+  "what": "Arabic translation"
+ },
+ {
+  "repo": "rajnandan1/kener",
+  "pr": 960,
+  "what": "Arabic translation and count-format fixes"
  }
 ]
