@@ -63,5 +63,10 @@
   "repo": "docmd-io/docmd",
   "pr": 318,
   "what": "CSS logical properties and Arabic font for RTL"
+ },
+ {
+  "repo": "docmd-io/docmd",
+  "pr": 319,
+  "what": "Fix RTL dir attribute escaping (RTL did not work on pages)"
  }
 ]

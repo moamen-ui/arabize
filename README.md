@@ -8,7 +8,7 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 
 ## Contributions
 
-13 pull requests, 2 merged.
+14 pull requests, 2 merged.
 
 | Project | What | PR | Status |
 |---|---|---|---|
@@ -25,3 +25,4 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 | [bytebase](https://github.com/bytebase/bytebase) | Arabic translation | [#22329](https://github.com/bytebase/bytebase/pull/22329) | Open |
 | [dyad](https://github.com/dyad-sh/dyad) | Arabic translation | [#5117](https://github.com/dyad-sh/dyad/pull/5117) | Open |
 | [docmd](https://github.com/docmd-io/docmd) | CSS logical properties and Arabic font for RTL | [#318](https://github.com/docmd-io/docmd/pull/318) | Open |
+| [docmd](https://github.com/docmd-io/docmd) | Fix RTL dir attribute escaping (RTL did not work on pages) | [#319](https://github.com/docmd-io/docmd/pull/319) | Open |
