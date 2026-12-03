@@ -8,7 +8,7 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 
 ## Contributions
 
-43 pull requests, 5 merged.
+44 pull requests, 5 merged.
 
 | Project | What | PR | Status |
 |---|---|---|---|
@@ -55,3 +55,4 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 | [decap-cms](https://github.com/decaporg/decap-cms) | Arabic translation (289 keys) | [#8115](https://github.com/decaporg/decap-cms/pull/8115) | Open |
 | [massCode](https://github.com/massCodeIO/massCode) | Arabic translation (2312 keys) | [#1013](https://github.com/massCodeIO/massCode/pull/1013) | Open |
 | [nocobase](https://github.com/nocobase/nocobase) | Arabic locale for v3 (language switcher, audit labels) | [#11854](https://github.com/nocobase/nocobase/pull/11854) | Open |
+| [FastGPT](https://github.com/labring/FastGPT) | Arabic translation (6,721 keys) | [#8710](https://github.com/labring/FastGPT/pull/8710) | Open |

@@ -213,5 +213,10 @@
   "repo": "nocobase/nocobase",
   "pr": 11854,
   "what": "Arabic locale for v3 (language switcher, audit labels)"
+ },
+ {
+  "repo": "labring/FastGPT",
+  "pr": 8710,
+  "what": "Arabic translation (6,721 keys)"
  }
 ]
