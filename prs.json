@@ -163,5 +163,10 @@
   "repo": "dbgate/dbgate",
   "pr": 1651,
   "what": "Arabic translation (1601 keys)"
+ },
+ {
+  "repo": "moonshine-software/moonshine",
+  "pr": 2114,
+  "what": "Arabic language files"
  }
 ]
