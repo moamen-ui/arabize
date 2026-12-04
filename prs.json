@@ -223,5 +223,10 @@
   "repo": "evershopcommerce/evershop",
   "pr": 1266,
   "what": "Arabic translation (e-commerce)"
+ },
+ {
+  "repo": "Wox-launcher/Wox",
+  "pr": 4783,
+  "what": "Arabic language pack (3,758 keys)"
  }
 ]
