@@ -263,5 +263,10 @@
   "repo": "Molunerfinn/PicGo",
   "pr": 1472,
   "what": "RTL: DirectionProvider and LTR URL/key fields"
+ },
+ {
+  "repo": "ant-design/pro-components",
+  "pr": 9821,
+  "what": "Arabic locale for ProLayout setting drawer"
  }
 ]
