@@ -228,5 +228,10 @@
   "repo": "Wox-launcher/Wox",
   "pr": 4783,
   "what": "Arabic language pack (3,758 keys)"
+ },
+ {
+  "repo": "mihomo-party-org/clash-party",
+  "pr": 2341,
+  "what": "Arabic translation (921 keys)"
  }
 ]

@@ -8,7 +8,7 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 
 ## Contributions
 
-46 pull requests, 7 merged.
+47 pull requests, 8 merged.
 
 | Project | What | PR | Status |
 |---|---|---|---|
@@ -57,4 +57,5 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 | [nocobase](https://github.com/nocobase/nocobase) | Arabic locale for v3 (language switcher, audit labels) | [#11854](https://github.com/nocobase/nocobase/pull/11854) | Open |
 | [FastGPT](https://github.com/labring/FastGPT) | Arabic translation (6,721 keys) | [#8710](https://github.com/labring/FastGPT/pull/8710) | Open |
 | [evershop](https://github.com/evershopcommerce/evershop) | Arabic translation (e-commerce) | [#1266](https://github.com/evershopcommerce/evershop/pull/1266) | Open |
-| [Wox](https://github.com/Wox-launcher/Wox) | Arabic language pack (3,758 keys) | [#4783](https://github.com/Wox-launcher/Wox/pull/4783) | Open |
+| [Wox](https://github.com/Wox-launcher/Wox) | Arabic language pack (3,758 keys) | [#4783](https://github.com/Wox-launcher/Wox/pull/4783) | Merged |
+| [clash-party](https://github.com/mihomo-party-org/clash-party) | Arabic translation (921 keys) | [#2341](https://github.com/mihomo-party-org/clash-party/pull/2341) | Open |
