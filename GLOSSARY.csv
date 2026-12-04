@@ -1,0 +1,24 @@
+english,arabic,context,seen_in
+Settings,الإعدادات,app settings page or menu,massCode; many
+Dark / Light,داكن / فاتح,theme names,ant-design-pro; pro-components
+Page style,نمط الصفحة,layout settings,pro-components
+Theme color,لون السمة,theme setting,pro-components
+Navigation mode,وضع التنقل,layout setting,pro-components
+Content width,عرض المحتوى,layout setting,pro-components
+Fixed / Fluid,ثابت / مرن,layout width options,pro-components
+Master password,كلمة المرور الرئيسية,password manager,padloc
+Vault,خزنة / الخزنة,password manager storage (use the definite form in headings),padloc; massCode
+Encryption,التشفير,security,padloc
+Sync,المزامنة,data synchronization,padloc
+Multi-factor authentication (MFA),المصادقة متعددة العوامل,security,padloc
+Biometric unlock,الفتح البيومتري,security,padloc
+Snippet,مقتطف,code snippet in a snippet manager,massCode
+Note,ملاحظة,note-taking,massCode
+Space,مساحة,workspace-like container,massCode
+Trash,سلة المهملات,deleted items,massCode
+Favorites,المفضلة,bookmarked items,massCode
+Sponsors,الرعاة,project sponsors,several
+Dataset,مجموعة البيانات,AI knowledge base,FastGPT
+Node,العقدة,workflow graph node,FastGPT
+Collection,المجموعة,a group of items inside a dataset,FastGPT
+Index model,نموذج التضمين,embedding model,FastGPT

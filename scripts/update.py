@@ -97,7 +97,7 @@ README_AR = """# تعريب
 ## كيف تشارك
 
 - جرّب [المُوجِّه الجاهز (Prompt)](PROMPT.md): يجعل مساعد الذكاء الاصطناعي لديك يقرأ سياسة المشروع أولًا، ويقرّر هل تُقبل المساهمة، ثم يُعِدّ طلب الدمج بالطريقة التي نعمل بها.
-- اقرأ [دليل المشاركة](CONTRIBUTING.md) لفهم القواعد والمنهج.
+- اقرأ [دليل المشاركة](CONTRIBUTING.md) لفهم القواعد والمنهج، و[دليل الأسلوب](STYLE-GUIDE.md) و[قاموس المصطلحات](GLOSSARY.csv).
 - لديك مشروع يحتاج إلى تعريب؟ [اقترحه هنا](../../issues/new?template=suggest-repo.yml).
 
 ## منهج العمل (باختصار)
@@ -133,7 +133,7 @@ The full list of projects and the statistics are on one page: [the list](LIST.en
 ## How to take part
 
 - Try the [ready-made prompt](PROMPT.md): it makes your AI assistant read the project's policy first, decide whether a contribution is welcome, and then prepare the PR the way we do.
-- Read the [contributing guide](CONTRIBUTING.md) for the rules and the method.
+- Read the [contributing guide](CONTRIBUTING.md) for the rules and the method, plus the [style guide](STYLE-GUIDE.md) and the [glossary](GLOSSARY.csv).
 - Have a project that needs Arabic? [Open a suggestion](../../issues/new?template=suggest-repo.yml).
 
 ## How we work (short)

@@ -14,7 +14,7 @@ We help open source projects with real users become available in Arabic: transla
 ## Translations
 - Same keys as the English file; placeholders (`{{name}}`, `%s`, `{0}`) unchanged.
 - Arabic has six plural forms (zero, one, two, few, many, other). Use the CLDR rule when the framework supports it.
-- Read each string at its call site; context changes meaning.
+- Read each string at its call site and in its screen (neighbouring strings, concatenated fragments); context changes meaning. See [STYLE-GUIDE.md](STYLE-GUIDE.md) and [GLOSSARY.csv](GLOSSARY.csv).
 - Keep a small glossary in the file, and keep brand names and code in Latin letters.
 - Have an independent reviewer (a person or another model) check it and fix what they find.
 
