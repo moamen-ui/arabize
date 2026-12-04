@@ -1,8 +1,6 @@
-# Prompt جاهز لمساعد الذكاء الاصطناعي / Ready-made AI prompt
+# Ready-made AI prompt
 
-انسخ النص اللي في الصندوق وادّيه لمساعدك (Claude Code أو Codex أو غيره)، وعدّل السطر الأول بمشروعك. المساعد هيقرا سياسة المشروع الأول، وممكن يقرر إنه ما يفتحش PR.
-
-Copy the text in the box, give it to your coding assistant, and edit the first line. The assistant reads the project's policy first and may decide not to open a PR.
+Copy the text in the box, give it to your coding assistant (Claude Code, Codex, ...), and edit the first line with your project. The assistant reads the project's policy first and may decide not to open a PR.
 
 ```text
 Project to localize: <https://github.com/owner/name>
@@ -45,8 +43,4 @@ STEP 6 - After the PR.
   Answer maintainer comments quickly, fix every review finding (also from review bots), thank them after the merge, accept a "no" politely. Then tell me the PR link so I can add it to the taareeb list.
 ```
 
-## ملاحظات / Notes
-
-- القواعد دي بتخلّي المساعد يحترم المشروع: لو في أي شك في السياسة، بيوقف ويسألك.
-- The gate in step 0 is the point: some projects do not accept AI-assisted work, and we respect that.
-- لو فتحت PR، ضيفه للقائمة بـPR على الريبو ده أو افتح issue. / If you open a PR, add it to the list with a PR here or an issue.
+If you open a PR, add it to the list with a PR here or an issue.

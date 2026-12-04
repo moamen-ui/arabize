@@ -4,34 +4,15 @@
 
 An open project to bring open source software to Arabic: UI translations, right-to-left (RTL) support, suitable Arabic fonts, and Arabic docs.
 
-I am Moamen (moamen-ui), a frontend developer. The goal is **100 merged pull requests** in real projects that have real users.
+## The idea
 
-## Numbers
+Many programs people use every day have no Arabic, or have Arabic without correct text direction. We want these programs to be properly usable for Arabic readers.
 
-| Total PRs | Merged | Open | Closed without merge |
-|---|---|---|---|
-| 54 | 14 | 39 | 1 |
+## The goal
 
-[Full list of every contribution](LIST.en.md)
+Localize the popular and large projects, and any project likely to be useful to people in general, and submit the work to the upstream projects as complete pull requests that are easy to review.
 
-## Merged so far
-
-| Project | Type | Details | PR | Status |
-|---|---|---|---|---|
-| [docmd](https://github.com/docmd-io/docmd) | Translation | Arabic UI translation | [#316](https://github.com/docmd-io/docmd/pull/316) | Merged |
-| [docmd](https://github.com/docmd-io/docmd) | Docs | Arabic README | [#317](https://github.com/docmd-io/docmd/pull/317) | Merged |
-| [dozzle](https://github.com/amir20/dozzle) | Translation | Arabic translation with CLDR plural rule | [#5782](https://github.com/amir20/dozzle/pull/5782) | Merged |
-| [editor](https://github.com/mdx-editor/editor) | Translation | Arabic translation | [#1005](https://github.com/mdx-editor/editor/pull/1005) | Merged |
-| [django-jazzmin](https://github.com/farridav/django-jazzmin) | Translation | Arabic translation | [#705](https://github.com/farridav/django-jazzmin/pull/705) | Merged |
-| [PicGo](https://github.com/Molunerfinn/PicGo) | Translation | Arabic translation | [#1470](https://github.com/Molunerfinn/PicGo/pull/1470) | Merged |
-| [PicGo](https://github.com/Molunerfinn/PicGo) | RTL | RTL layout support (logical utilities, dir and lang, Arabic font) | [#1471](https://github.com/Molunerfinn/PicGo/pull/1471) | Merged |
-| [hextra](https://github.com/imfing/hextra) | Translation | Arabic translation | [#1074](https://github.com/imfing/hextra/pull/1074) | Merged |
-| [v2rayN](https://github.com/2dust/v2rayN) | Translation | Arabic translation (623 keys) | [#10759](https://github.com/2dust/v2rayN/pull/10759) | Merged |
-| [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | Translation | Arabic translation (1502 strings) | [#4885](https://github.com/dgtlmoon/changedetection.io/pull/4885) | Merged |
-| [Wox](https://github.com/Wox-launcher/Wox) | Translation | Arabic language pack (3,758 keys) | [#4783](https://github.com/Wox-launcher/Wox/pull/4783) | Merged |
-| [clash-party](https://github.com/mihomo-party-org/clash-party) | Translation | Arabic translation (921 keys) | [#2341](https://github.com/mihomo-party-org/clash-party/pull/2341) | Merged |
-| [PicGo-Core](https://github.com/PicGo/PicGo-Core) | Translation | Arabic translation for the CLI and upload messages | [#211](https://github.com/PicGo/PicGo-Core/pull/211) | Merged |
-| [PicGo](https://github.com/Molunerfinn/PicGo) | RTL | RTL: DirectionProvider and LTR URL/key fields | [#1472](https://github.com/Molunerfinn/PicGo/pull/1472) | Merged |
+The full list of projects and the statistics are on one page: [the list](LIST.en.md).
 
 ## How to take part
 

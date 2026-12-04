@@ -78,25 +78,22 @@ Want to add a project to the list? See the [contributing guide](CONTRIBUTING.md)
 merged_ar = table(True, "MERGED")
 merged_en = table(False, "MERGED")
 
-README_AR = f"""# تعريب
+README_AR = """# تعريب
 
 [English](README.en.md)
 
 مشروع مفتوح لتعريب البرمجيات مفتوحة المصدر: ترجمة الواجهات، ودعم الكتابة من اليمين إلى اليسار (RTL)، واختيار خطوط عربية مناسبة، وتوثيق المشاريع بالعربية.
 
-أنا مؤمن عبدالرؤف (moamen-ui)، مطوّر واجهات. أعمل على أن تكون البرامج التي نستخدمها كل يوم متاحة بصورة لائقة لقارئ العربية. الهدف: **100 طلب دمج** في مشاريع حقيقية لها مستخدمون.
+## الفكرة
 
-## الأرقام
+كثيرٌ من البرامج التي يستخدمها الناس كل يوم لا تتوفر بالعربية، أو تتوفر بلا دعمٍ صحيح لاتجاه الكتابة. نريد أن تصبح هذه البرامج متاحة لقارئ العربية بصورة لائقة.
 
-| إجمالي الطلبات | المدموجة | المفتوحة | المغلقة دون دمج |
-|---|---|---|---|
-| {total} | {merged} | {opened} | {closed} |
+## الهدف
 
-[القائمة الكاملة لجميع المساهمات](LIST.md)
+تعريب المشاريع المشهورة والكبيرة، وأي مشروع يُرجى أن ينفع الناس عمومًا، وتقديم ذلك إلى المشاريع الأصلية بطلبات دمج (Pull Requests) مكتملة وسهلة المراجعة.
 
-## ما تمّ دمجه
+القائمة الكاملة للمشاريع والإحصائيات في صفحة واحدة: [القائمة](LIST.md).
 
-{merged_ar}
 ## كيف تشارك
 
 - جرّب [المُوجِّه الجاهز (Prompt)](PROMPT.md): يجعل مساعد الذكاء الاصطناعي لديك يقرأ سياسة المشروع أولًا، ويقرّر هل تُقبل المساهمة، ثم يُعِدّ طلب الدمج بالطريقة التي نعمل بها.
@@ -117,25 +114,22 @@ README_AR = f"""# تعريب
 تُعَدّ الترجمات بمساعدة أدوات الذكاء الاصطناعي وتُراجَع مراجعة مستقلة، لكن مراجعة متحدّث أصلي مفيدة دائمًا. إن وجدت مصطلحًا خاطئًا فافتح issue أو PR.
 """
 
-README_EN = f"""# Taareeb (تعريب)
+README_EN = """# Taareeb (تعريب)
 
 [العربية](README.md)
 
 An open project to bring open source software to Arabic: UI translations, right-to-left (RTL) support, suitable Arabic fonts, and Arabic docs.
 
-I am Moamen (moamen-ui), a frontend developer. The goal is **100 merged pull requests** in real projects that have real users.
+## The idea
 
-## Numbers
+Many programs people use every day have no Arabic, or have Arabic without correct text direction. We want these programs to be properly usable for Arabic readers.
 
-| Total PRs | Merged | Open | Closed without merge |
-|---|---|---|---|
-| {total} | {merged} | {opened} | {closed} |
+## The goal
 
-[Full list of every contribution](LIST.en.md)
+Localize the popular and large projects, and any project likely to be useful to people in general, and submit the work to the upstream projects as complete pull requests that are easy to review.
 
-## Merged so far
+The full list of projects and the statistics are on one page: [the list](LIST.en.md).
 
-{merged_en}
 ## How to take part
 
 - Try the [ready-made prompt](PROMPT.md): it makes your AI assistant read the project's policy first, decide whether a contribution is welcome, and then prepare the PR the way we do.
