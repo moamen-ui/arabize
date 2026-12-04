@@ -258,5 +258,10 @@
   "repo": "ant-design/ant-design-pro",
   "pr": 11998,
   "what": "Arabic locale with RTL layout and font"
+ },
+ {
+  "repo": "Molunerfinn/PicGo",
+  "pr": 1472,
+  "what": "RTL: DirectionProvider and LTR URL/key fields"
  }
 ]
