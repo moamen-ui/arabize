@@ -293,5 +293,10 @@
   "repo": "hackjutsu/Lepton",
   "pr": 704,
   "what": "Arabic interface locale (ar.js, 167 keys, registered + tests + docs)"
+ },
+ {
+  "repo": "glushchenko/fsnotes",
+  "pr": 2063,
+  "what": "Arabic localization for the macOS and iOS notes app (xcstrings catalogs)"
  }
 ]

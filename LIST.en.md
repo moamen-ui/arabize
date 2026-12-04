@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **59** pull requests: **19** merged, **38** open, **2** closed without merge.
+Total: **60** pull requests: **19** merged, **39** open, **2** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -64,6 +64,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [ezbookkeeping](https://github.com/mayswind/ezbookkeeping) | Translation | Arabic translation | [#788](https://github.com/mayswind/ezbookkeeping/pull/788) | Open |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | Translation | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | Open |
 | [Lepton](https://github.com/hackjutsu/Lepton) | Translation | Arabic interface locale (ar.js, 167 keys, registered + tests + docs) | [#704](https://github.com/hackjutsu/Lepton/pull/704) | Open |
+| [fsnotes](https://github.com/glushchenko/fsnotes) | Translation | Arabic localization for the macOS and iOS notes app (xcstrings catalogs) | [#2063](https://github.com/glushchenko/fsnotes/pull/2063) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 
