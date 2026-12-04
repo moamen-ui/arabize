@@ -8,7 +8,7 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 
 ## Contributions
 
-47 pull requests, 8 merged.
+48 pull requests, 9 merged.
 
 | Project | What | PR | Status |
 |---|---|---|---|
@@ -39,7 +39,7 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [cat-catch](https://github.com/xifangczy/cat-catch) | Arabic translation | [#1121](https://github.com/xifangczy/cat-catch/pull/1121) | Open |
 | [SingleFile](https://github.com/gildas-lormeau/SingleFile) | Arabic translation | [#2094](https://github.com/gildas-lormeau/SingleFile/pull/2094) | Open |
-| [PicGo](https://github.com/Molunerfinn/PicGo) | RTL layout support (logical utilities, dir and lang, Arabic font) | [#1471](https://github.com/Molunerfinn/PicGo/pull/1471) | Open |
+| [PicGo](https://github.com/Molunerfinn/PicGo) | RTL layout support (logical utilities, dir and lang, Arabic font) | [#1471](https://github.com/Molunerfinn/PicGo/pull/1471) | Merged |
 | [CRM](https://github.com/ChurchCRM/CRM) | RTL setup wizard (dir and isRTL stylesheet, lang follows the page locale) | [#12437](https://github.com/ChurchCRM/CRM/pull/12437) | Open |
 | [editor](https://github.com/mdx-editor/editor) | RTL fixes: toolbar and popups direction, table cells, code block | [#1006](https://github.com/mdx-editor/editor/pull/1006) | Open |
 | [web-clipper](https://github.com/webclipper/web-clipper) | Arabic translation | [#1371](https://github.com/webclipper/web-clipper/pull/1371) | Open |
@@ -59,3 +59,4 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 | [evershop](https://github.com/evershopcommerce/evershop) | Arabic translation (e-commerce) | [#1266](https://github.com/evershopcommerce/evershop/pull/1266) | Open |
 | [Wox](https://github.com/Wox-launcher/Wox) | Arabic language pack (3,758 keys) | [#4783](https://github.com/Wox-launcher/Wox/pull/4783) | Merged |
 | [clash-party](https://github.com/mihomo-party-org/clash-party) | Arabic translation (921 keys) | [#2341](https://github.com/mihomo-party-org/clash-party/pull/2341) | Open |
+| [vue-vben-admin](https://github.com/vbenjs/vue-vben-admin) | Arabic language pack and font stack | [#8547](https://github.com/vbenjs/vue-vben-admin/pull/8547) | Open |

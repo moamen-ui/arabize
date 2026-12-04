@@ -233,5 +233,10 @@
   "repo": "mihomo-party-org/clash-party",
   "pr": 2341,
   "what": "Arabic translation (921 keys)"
+ },
+ {
+  "repo": "vbenjs/vue-vben-admin",
+  "pr": 8547,
+  "what": "Arabic language pack and font stack"
  }
 ]
