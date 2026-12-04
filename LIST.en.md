@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **54** pull requests: **14** merged, **39** open, **1** closed without merge.
+Total: **55** pull requests: **15** merged, **39** open, **1** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -14,6 +14,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [django-jazzmin](https://github.com/farridav/django-jazzmin) | Translation | Arabic translation | [#705](https://github.com/farridav/django-jazzmin/pull/705) | Merged |
 | [PicGo](https://github.com/Molunerfinn/PicGo) | Translation | Arabic translation | [#1470](https://github.com/Molunerfinn/PicGo/pull/1470) | Merged |
 | [PicGo](https://github.com/Molunerfinn/PicGo) | RTL | RTL layout support (logical utilities, dir and lang, Arabic font) | [#1471](https://github.com/Molunerfinn/PicGo/pull/1471) | Merged |
+| [editor](https://github.com/mdx-editor/editor) | RTL | RTL fixes: toolbar and popups direction, table cells, code block | [#1006](https://github.com/mdx-editor/editor/pull/1006) | Merged |
 | [hextra](https://github.com/imfing/hextra) | Translation | Arabic translation | [#1074](https://github.com/imfing/hextra/pull/1074) | Merged |
 | [v2rayN](https://github.com/2dust/v2rayN) | Translation | Arabic translation (623 keys) | [#10759](https://github.com/2dust/v2rayN/pull/10759) | Merged |
 | [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | Translation | Arabic translation (1502 strings) | [#4885](https://github.com/dgtlmoon/changedetection.io/pull/4885) | Merged |
@@ -42,7 +43,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [cat-catch](https://github.com/xifangczy/cat-catch) | Translation | Arabic translation | [#1121](https://github.com/xifangczy/cat-catch/pull/1121) | Open |
 | [SingleFile](https://github.com/gildas-lormeau/SingleFile) | Translation | Arabic translation | [#2094](https://github.com/gildas-lormeau/SingleFile/pull/2094) | Open |
 | [CRM](https://github.com/ChurchCRM/CRM) | RTL | RTL setup wizard (dir and isRTL stylesheet, lang follows the page locale) | [#12437](https://github.com/ChurchCRM/CRM/pull/12437) | Open |
-| [editor](https://github.com/mdx-editor/editor) | RTL | RTL fixes: toolbar and popups direction, table cells, code block | [#1006](https://github.com/mdx-editor/editor/pull/1006) | Open |
 | [web-clipper](https://github.com/webclipper/web-clipper) | Translation | Arabic translation | [#1371](https://github.com/webclipper/web-clipper/pull/1371) | Open |
 | [vimium-c](https://github.com/gdh1995/vimium-c) | Docs | Arabic translation and README | [#1476](https://github.com/gdh1995/vimium-c/pull/1476) | Open |
 | [dbgate](https://github.com/dbgate/dbgate) | Translation | Arabic translation (1601 keys) | [#1651](https://github.com/dbgate/dbgate/pull/1651) | Open |
@@ -60,6 +60,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | RTL | RTL follow-ups and Arabic font | [#4895](https://github.com/dgtlmoon/changedetection.io/pull/4895) | Open |
 | [ant-design-pro](https://github.com/ant-design/ant-design-pro) | RTL | Arabic locale with RTL layout and font | [#11998](https://github.com/ant-design/ant-design-pro/pull/11998) | Open |
 | [pro-components](https://github.com/ant-design/pro-components) | Translation | Arabic locale for ProLayout setting drawer | [#9821](https://github.com/ant-design/pro-components/pull/9821) | Open |
+| [mui-x](https://github.com/mui/mui-x) | Translation | Arabic locale for Date and Time Pickers, plus Data Grid and Scheduler gaps | [#24417](https://github.com/mui/mui-x/pull/24417) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 
 Want to add a project to the list? See the [contributing guide](CONTRIBUTING.md).

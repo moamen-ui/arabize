@@ -268,5 +268,10 @@
   "repo": "ant-design/pro-components",
   "pr": 9821,
   "what": "Arabic locale for ProLayout setting drawer"
+ },
+ {
+  "repo": "mui/mui-x",
+  "pr": 24417,
+  "what": "Arabic locale for Date and Time Pickers, plus Data Grid and Scheduler gaps"
  }
 ]
