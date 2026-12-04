@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **61** pull requests: **19** merged, **40** open, **2** closed without merge.
+Total: **62** pull requests: **19** merged, **41** open, **2** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -66,6 +66,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [Lepton](https://github.com/hackjutsu/Lepton) | Translation | Arabic interface locale (ar.js, 167 keys, registered + tests + docs) | [#704](https://github.com/hackjutsu/Lepton/pull/704) | Open |
 | [fsnotes](https://github.com/glushchenko/fsnotes) | Translation | Arabic localization for the macOS and iOS notes app (xcstrings catalogs) | [#2063](https://github.com/glushchenko/fsnotes/pull/2063) | Open |
 | [hugo-book](https://github.com/alex-shpak/hugo-book) | Translation | Arabic interface translation for the Hugo Book docs theme (i18n/ar.yaml) | [#845](https://github.com/alex-shpak/hugo-book/pull/845) | Open |
+| [apostrophe](https://github.com/apostrophecms/apostrophe) | Translation | Arabic translation of the admin UI and 18 bundled modules (about 1,750 keys, six plural forms) | [#5844](https://github.com/apostrophecms/apostrophe/pull/5844) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 

@@ -303,5 +303,10 @@
   "repo": "alex-shpak/hugo-book",
   "pr": 845,
   "what": "Arabic interface translation for the Hugo Book docs theme (i18n/ar.yaml)"
+ },
+ {
+  "repo": "apostrophecms/apostrophe",
+  "pr": 5844,
+  "what": "Arabic translation of the admin UI and 18 bundled modules (about 1,750 keys, six plural forms)"
  }
 ]
