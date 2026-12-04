@@ -308,5 +308,10 @@
   "repo": "apostrophecms/apostrophe",
   "pr": 5844,
   "what": "Arabic translation of the admin UI and 18 bundled modules (about 1,750 keys, six plural forms)"
+ },
+ {
+  "repo": "babybuddy/babybuddy",
+  "pr": 1205,
+  "what": "Arabic translation"
  }
 ]
