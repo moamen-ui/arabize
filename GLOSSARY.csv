@@ -1,24 +1,406 @@
-english,arabic,context,seen_in
-Settings,الإعدادات,app settings page or menu,massCode; many
-Dark / Light,داكن / فاتح,theme names,ant-design-pro; pro-components
-Page style,نمط الصفحة,layout settings,pro-components
-Theme color,لون السمة,theme setting,pro-components
-Navigation mode,وضع التنقل,layout setting,pro-components
-Content width,عرض المحتوى,layout setting,pro-components
-Fixed / Fluid,ثابت / مرن,layout width options,pro-components
-Master password,كلمة المرور الرئيسية,password manager,padloc
-Vault,خزنة / الخزنة,password manager storage (use the definite form in headings),padloc; massCode
-Encryption,التشفير,security,padloc
-Sync,المزامنة,data synchronization,padloc
-Multi-factor authentication (MFA),المصادقة متعددة العوامل,security,padloc
-Biometric unlock,الفتح البيومتري,security,padloc
-Snippet,مقتطف,code snippet in a snippet manager,massCode
-Note,ملاحظة,note-taking,massCode
-Space,مساحة,workspace-like container,massCode
-Trash,سلة المهملات,deleted items,massCode
-Favorites,المفضلة,bookmarked items,massCode
-Sponsors,الرعاة,project sponsors,several
-Dataset,مجموعة البيانات,AI knowledge base,FastGPT
-Node,العقدة,workflow graph node,FastGPT
-Collection,المجموعة,a group of items inside a dataset,FastGPT
-Index model,نموذج التضمين,embedding model,FastGPT
+english,arabic,domain,notes,avoid
+Add,إضافة,ui,button = verbal noun,أضف (in buttons)
+Create,إنشاء,ui,,أنشئ (in buttons)
+New (adj.),جديد / جديدة,ui,agrees with noun: مشروع جديد; صفحة جديدة,جديد صفحة
+Edit,تعديل,ui,Editor = المحرر,تحرير (pick one)
+Delete,حذف,ui,destroys data,إزالة (when data is destroyed)
+Remove,إزالة,ui,takes out of list; data kept,حذف (when data is kept)
+Save,حفظ,ui,,احفظ (in buttons)
+Save as,حفظ باسم,ui,,حفظ ك
+Cancel,إلغاء,ui,,
+OK,موافق,ui,,حسنًا
+Apply,تطبيق,ui,,
+Confirm,تأكيد,ui,,
+Close,إغلاق,ui,,
+Dismiss,إغلاق,ui,banners/toasts; nothing is rejected,رفض
+Back,رجوع,ui,,عودة للخلف
+Next,التالي,ui,,
+Previous,السابق,ui,,
+Continue,متابعة,ui,,استمرار
+Done,تم,ui,,منتهي
+Finish,إنهاء,ui,,
+Skip,تخطٍّ,ui,verbal noun,تخطى (past verb)
+Search,بحث,ui,placeholder: بحث...,ابحث (in buttons)
+Filter (noun),المرشّح,ui,action = تصفية,فلتر; الفلاتر
+Filter (action),تصفية,ui,,فلترة
+Sort,فرز,ui,Sort by = الفرز حسب,ترتيب (for sort)
+Sort ascending / descending,فرز تصاعدي / تنازلي,ui,,
+Group by,التجميع حسب,ui,,
+Refresh,تحديث,ui,if Update on same screen: إعادة تحميل,
+Reload,إعادة تحميل,ui,,
+Copy,نسخ,ui,to clipboard,
+Duplicate,تكرار,ui,Copy already = نسخ,نسخ (for duplicate)
+Clone,استنساخ,ui,repos/VMs,
+Rename,إعادة تسمية,ui,,
+Move,نقل,ui,Move up = نقل إلى الأعلى,
+Export,تصدير,ui,,
+Import,استيراد,ui,,
+View (verb),عرض,ui,,
+View (saved layout),طريقة العرض,ui,plural طرق العرض; not display,عرض (alone)
+Preview,معاينة,ui,,
+Show more / Show less,عرض المزيد / عرض أقل,ui,,
+Expand / Collapse,توسيع / طي,ui,,
+Show / Hide,إظهار / إخفاء,ui,,
+Toggle X,إظهار X أو إخفاؤه / تفعيل X أو تعطيله,ui,say both states,تبديل X
+Select,تحديد,ui,one verb for Select app-wide,اختيار (mixed with تحديد)
+Choose,اختيار,ui,free choice among options,
+Select all,تحديد الكل,ui,,
+Clear,مسح,ui,,تنظيف
+Reset,إعادة التعيين,ui,one form for all Reset,إعادة الضبط; إعادة الضبط إلى
+Restore defaults,استعادة الإعدادات الافتراضية,ui,,
+Undo,تراجع,ui,,
+Redo,إعادة,ui,standard short label,إعادة تنفيذ الإجراء
+Submit,إرسال,ui,,تقديم
+Send,إرسال,ui,,
+Yes / No,نعم / لا,ui,prefer action names in dialogs,
+Retry,إعادة المحاولة,ui,,حاول مجددًا (in buttons)
+Learn more,معرفة المزيد,ui,,تعلم المزيد
+Get started,البدء,ui,,ابدأ الآن (in buttons)
+About,حول,ui,About X = حول X,عن
+Home,الرئيسية,ui,,البيت
+Dashboard,لوحة التحكم,ui,,لوحة القيادة; داشبورد
+Menu,القائمة,ui,,
+Dropdown,قائمة منسدلة,ui,,
+List,القائمة,ui,,
+Sidebar,الشريط الجانبي,ui,,
+Toolbar,شريط الأدوات,ui,,
+Status bar,شريط الحالة,ui,,
+Command palette,لوحة الأوامر,ui,,
+Dialog,مربع الحوار,ui,Close dialog = إغلاق النافذة,
+Tab,علامة تبويب,ui,in-app tab strip: تبويب,لسان; ألسنة
+Widget,الأداة,ui,dashboard widget,ودجت
+Component,المكوّن,ui,,
+Link,الرابط,ui,doc editors: ارتباط تشعبي,وصلة
+Form,النموذج,ui,,استمارة
+Key (key-value),المفتاح,ui,,
+Item,عنصر,ui,plural عناصر; 11-99 عنصرًا,بند
+Checkbox,مربع اختيار,ui,مفتاح = toggle switch,مفتاح اختيار
+Toggle switch,مفتاح تبديل,ui,,زر تبديل
+Radio button,زر اختيار,ui,,زر راديو
+Tooltip,تلميح,ui,,
+Placeholder (input hint),نص إرشادي,ui,,عنصر نائب
+Breadcrumb,مسار التنقل,ui,,فتات الخبز
+Drag and drop,اسحب وأفلت,ui,,اسحب وأسقط
+Zoom in / Zoom out,تكبير / تصغير,ui,,
+Full screen,ملء الشاشة,ui,,شاشة كاملة
+Keyboard shortcut,اختصار لوحة المفاتيح,ui,short form: الاختصار,
+Pin / Unpin,تثبيت / إلغاء التثبيت,ui,,
+Favorites,المفضلة,ui,,
+Bookmark,إشارة مرجعية,ui,,
+Tag,وسم,ui,plural الوسوم,علامة; تاغ
+Label,التسمية,ui,distinct from Tag,وسم (when product also has tags)
+Category,الفئة,ui,,التصنيف (pick one)
+Mention,إشارة,ui,Mentions tab = الإشارات,التذكيرات
+Activity (feed),النشاط,ui,,
+Created at,تاريخ الإنشاء,ui,column header = noun,أُنشئ في
+Updated at,تاريخ التحديث,ui,,حُدّث في
+Started at / Finished at,وقت البدء / وقت الانتهاء,ui,,بدأ في / انتهى في
+Expires at,تاريخ انتهاء الصلاحية,ui,,تنتهي صلاحيته في
+Created by / Edited by,أُنشئ بواسطة / عُدِّل بواسطة,ui,above a name,أنشأها; عدّلها
+Actions,الإجراءات,ui,table column,خيارات
+Options,الخيارات,ui,,
+Total,الإجمالي,ui,,المجموع الكلي
+Page X of Y,صفحة {x} من {y},ui,,
+Items per page,عدد العناصر في الصفحة,ui,,
+No results,لا توجد نتائج,ui,,لا نتائج
+No data,لا توجد بيانات,ui,,
+Opacity,العتامة,ui,inverse of transparency,الشفافية
+Visibility,مستوى الظهور,ui,,الرؤية
+Focus (input),التركيز,ui,,تحديد
+Hover,تحريك المؤشر فوق,ui,instruction: حرّك المؤشر فوق,مرّر (means scroll)
+Scroll,التمرير,ui,,
+Extra small / Extra large,صغير جدًا / كبير جدًا,ui,,أصغر من الصغير
+Selected,محدد,state,count label: المحدد: {n},مختار
+Status,الحالة,state,,
+Enabled / Disabled,مفعّل / معطّل,state,on/off state labels,فتح / إغلاق
+Enable / Disable,تفعيل / تعطيل,state,,
+Activate / Deactivate,تنشيط / إلغاء التنشيط,state,accounts; licenses; window focus,تفعيل (for activate)
+On / Off,تشغيل / إيقاف,state,power-like switches,
+Active / Inactive,نشط / غير نشط,state,,فعّال
+Online / Offline,متصل / غير متصل,state,,أونلاين
+Pending,قيد الانتظار,state,,معلّق
+In progress,قيد التنفيذ,state,,جاري
+In review,قيد المراجعة,state,,
+Completed,مكتمل,state,date column: تاريخ الاكتمال,اكتمل (verb)
+Draft,مسودة,state,,
+Archived,مؤرشف,state,action: أرشفة,
+General,عام,state,settings section only,
+Optional / Required,اختياري / مطلوب,state,,إجباري
+Read-only,للقراءة فقط,state,,
+Loading...,جارٍ التحميل...,state,Saving... = جارٍ الحفظ...,جاري
+Success,تم بنجاح,notify,toast title: تم بنجاح!,نجاح!
+Successful / Failed (stat labels),تم بنجاح / فشل,notify,,ناجح / فاشل
+Error,خطأ,notify,,غلطة
+Alert,تنبيه,notify,,
+Notification,إشعار,notify,plural الإشعارات,إخطار
+Failed to X,تعذّر X,notify,تعذّر + verbal noun,فشل في X
+Something went wrong,حدث خطأ ما,notify,,شيء ما خطأ
+Please try again,يرجى المحاولة مرة أخرى,notify,,حاول ثانية
+Not found,غير موجود / لم يُعثر على,notify,impersonal passive,لم نجد
+Invalid,غير صالح,notify,incorrect password = غير صحيحة,خاطئ
+This action cannot be undone,لا يمكن التراجع عن هذا الإجراء,notify,,هذا الفعل لا رجعة فيه
+Are you sure you want to delete X?,هل تريد حذف X؟,notify,question + consequence line,هل أنت متأكد أنك تريد
+Mark as read,تعيين كمقروء,notify,all: تعيين الكل كمقروء,
+Timeout,انتهت المهلة,notify,setting label: المهلة,وقت مستقطع
+Sign in / Log in,تسجيل الدخول,auth,,دخول
+Sign out / Log out,تسجيل الخروج,auth,,خروج
+Sign up / Register,إنشاء حساب,auth,تسجيل alone is ambiguous,تسجيل
+Profile (user),الملف الشخصي,auth,,البروفايل
+Bio,نبذة شخصية,auth,,الملف الشخصي
+Password,كلمة المرور,auth,,كلمة السر
+Forgot password?,نسيت كلمة المرور؟,auth,,
+Master password,كلمة المرور الرئيسية,auth,,
+Remember me,تذكرني,auth,,
+Authentication,المصادقة,auth,,التوثيق
+Authorization,التفويض,auth,not authentication,المصادقة
+Two-factor authentication,المصادقة الثنائية,auth,,التحقق بخطوتين
+Multi-factor authentication (MFA),المصادقة متعددة العوامل,auth,,
+Verification code,رمز التحقق,auth,,كود التحقق
+Recovery code,رمز الاسترداد,auth,,
+Passkey,مفتاح المرور,auth,,
+Single sign-on (SSO),تسجيل الدخول الموحّد (SSO),auth,,
+Session,الجلسة,auth,,
+Token (auth),رمز الوصول,auth,,توكن
+API key,مفتاح API,auth,,
+Secret (API),المفتاح السري,auth,,
+Client secret,سر العميل,auth,matches معرّف العميل,السر السري
+Client ID,معرّف العميل,auth,,
+Permission,الصلاحية,auth,plural الصلاحيات; one term app-wide,الإذن (mixed)
+Role,الدور,auth,,
+Access,الوصول,auth,,
+Grant (access),منح,auth,noun label: منحة,
+Revoke (granted access),سحب,auth,Revoked = مسحوب,إلغاء صلاحية (mixed)
+Revoke (session/token),إبطال,auth,invalidates credential,سحب (for tokens)
+Impersonate user,الدخول بصفة المستخدم,auth,admin action,انتحال هوية
+Administrator,المسؤول,auth,,الأدمن
+Administration,الإدارة,auth,,
+Organization,المؤسسة,auth,,المنظمة
+Group (of users),المجموعة,auth,,
+Encryption,التشفير,auth,,
+Encrypt / Decrypt,تشفير / فك التشفير,auth,,
+End-to-end encryption,التشفير من طرف إلى طرف,auth,,
+Vault,الخزنة,auth,plural الخزائن,
+Lock / Unlock,قفل / فتح القفل,auth,,
+Biometric unlock,الفتح البيومتري,auth,,
+Trusted device,جهاز موثوق,auth,,
+Mask (algorithm),قناع,auth,Full mask = القناع الكامل,الإخفاء الكامل
+Mask (action) / Unmask,إخفاء / كشف,auth,,غير المخفية
+Security,الأمان,auth,,الحماية
+Cookies,ملفات تعريف الارتباط,auth,,الكوكيز; الكعك
+Folder / Directory,مجلد,files,one word for both,دليل
+Root (folder),الجذر,files,,
+Format,التنسيق,files,Copy as Markdown = نسخ بتنسيق Markdown,كـ Markdown
+File extension,امتداد الملف,files,,
+Attachment,مرفق,files,,
+Browse,استعراض,files,,تصفح (for file picker)
+Upload,رفع,files,,تحميل
+Download,تنزيل,files,,تحميل
+Recent,الأخيرة,files,,الحديثة
+Trash,سلة المهملات,files,,
+Empty trash,إفراغ سلة المهملات,files,,
+Replace / Overwrite,استبدال,files,,الكتابة فوق
+Find and replace,بحث واستبدال,files,,
+Sync,المزامنة,files,,
+Cloud,السحابة,files,,الكلاود
+Encoding,الترميز,files,,
+Compress / Extract,ضغط / فك الضغط,files,,
+Document,المستند,files,,الوثيقة
+Thumbnail,صورة مصغّرة,files,,
+Clipboard,الحافظة,files,,
+Backup,نسخة احتياطية,files,,
+Restore,استعادة,files,,
+Version,الإصدار,files,نسخة = copy only,نسخة
+Copy (noun),نسخة,files,,
+Settings,الإعدادات,settings,,الضبط
+Preferences,التفضيلات,settings,,
+Appearance,المظهر,settings,,
+Theme,السمة,settings,Appearance = المظهر,الثيم
+Dark mode / Light mode,الوضع الداكن / الوضع الفاتح,settings,,الليلي; المضيء
+Follow system,حسب النظام,settings,,
+Font / Font size,الخط / حجم الخط,settings,,
+Configuration,التهيئة,settings,config file = ملف التهيئة,التكوين
+Configure,تهيئة,settings,,ضبط (mixed)
+Profile (named config set),ملف الإعداد,settings,proxy/subscription apps,الملف الشخصي
+Profile (browser/app user profile),ملف تعريف,settings,,
+Startup / Launch at login,بدء التشغيل / التشغيل عند تسجيل الدخول,settings,,
+Check for updates,التحقق من وجود تحديثات,settings,,
+Update (software),تحديث,settings,,
+Upgrade,ترقية,settings,,رقِّ
+Auto update,التحديث التلقائي,settings,,
+System tray,علبة النظام,settings,,الدرج
+Changelog,سجل التغييرات,settings,,
+What's new,ما الجديد,settings,,
+License,الترخيص,settings,,الرخصة
+Terms of service,شروط الخدمة,settings,,
+Privacy policy,سياسة الخصوصية,settings,,
+Feedback,الملاحظات,settings,button: إرسال ملاحظات,التغذية الراجعة
+Report a bug,الإبلاغ عن خطأ,settings,,
+Sponsors,الرعاة,settings,,الداعمون
+Contributors,المساهمون,settings,,
+Documentation,التوثيق,dev,Docs (files) = المستندات,الوثائق
+Code,الكود,dev,شيفرة also means cipher,الشيفرة; الشفرة (mixed)
+Code block / Inline code,كتلة كود / كود مضمّن,dev,,
+Source code,الكود المصدري,dev,,
+Script,النص البرمجي,dev,plural النصوص البرمجية,سكربت; برنامج نصي
+Snippet,مقتطف,dev,,
+Plugin / Extension / Add-on,الإضافة,dev,plural الإضافات,الملحق; البلجن
+Marketplace,سوق الإضافات,dev,,
+Repository,المستودع,dev,,الريبو
+Branch,الفرع,dev,,
+Commit,الإيداع (Commit),dev,Latin on first use,الالتزام
+Pull request,طلب سحب,dev,,
+Merge,دمج,dev,,
+Issue (tracker),مشكلة,dev,,قضية
+Release (noun),الإصدار,dev,,
+Deploy / Deployment,النشر,dev,,النشر والتوزيع
+Publish,نشر,dev,,
+Rollback,التراجع,dev,undoes applied change,الرجوع إلى الإصدار السابق
+Environment,البيئة,dev,production env = بيئة الإنتاج,
+Secret (env),السر,dev,,
+Debug,تصحيح الأخطاء,dev,,
+Terminal,الطرفية,dev,,التيرمنال
+Shell,الصدفة (Shell),dev,,القشرة
+Console,وحدة التحكم,dev,,الكونسول
+Dependency,الاعتمادية,dev,,التبعية
+Container,الحاوية,dev,,
+Image (container),الصورة,dev,,الإيميج
+Volume,وحدة التخزين,dev,,
+Cluster,العنقود,dev,,الكلستر
+Agent (software),الوكيل,dev,if proxy exists: proxy = البروكسي,
+Process / Kill process,العملية / إنهاء العملية,dev,,قتل
+Thread (CPU),خيط المعالجة,dev,chat thread = سلسلة الرسائل,
+Log / Logs,السجل / السجلات,dev,log line = سطر السجل,
+Fatal (log level),فادح,dev,,قاتل
+Cache / Clear cache,ذاكرة التخزين المؤقت / مسح ذاكرة التخزين المؤقت,dev,,الكاش
+Webhook,Webhook,dev,keep Latin,خطاف الويب
+Endpoint,نقطة النهاية,dev,access point = Wi-Fi,نقطة الوصول
+Slug,المعرّف النصي (Slug),dev,,الجزء المختصر
+Request body (HTTP),محتوى الطلب,dev,,الجسم
+Hash,التجزئة (Hash),dev,so Split ≠ تجزئة,الهاش
+Developer tools,أدوات المطوّر,dev,,
+Monitor (status check),المراقِب,dev,masculine; plural المراقِبون,المراقِبات
+Uptime (percentage),نسبة التوافر,dev,duration sense: مدة التشغيل,
+Up / Down (service),يعمل / لا يعمل,dev,معطّل = disabled,معطّل
+Degraded,متدهور,dev,,
+Incident,حادثة,dev,,
+Instance,المثيل,dev,نسخة = copy,نسخة
+Bucket (storage),Bucket,dev,keep Latin,دلو
+Database,قاعدة البيانات,db,,الداتابيز
+Column / Row / Cell,عمود / صف / خلية,db,,
+Record,السجل,db,plural السجلات,القيد
+Schema,المخطط,db,schema diagram = مخطط البنية,مخطط المخطط
+Diagram,الرسم التخطيطي,db,,
+Chart,الرسم البياني,db,,
+Visualize / Visualization,تمثيل بياني,db,,تصوير
+Primary key / Foreign key,المفتاح الأساسي / المفتاح الخارجي,db,,المفتاح الأجنبي
+Migration,الترحيل,db,,الهجرة
+Transaction,المعاملة,db,also finance,الصفقة
+View (database),العرض (View),db,,
+Trigger,المشغّل,db,also workflow trigger,الزناد
+Stored procedure,الإجراء المخزّن,db,,
+Data source,مصدر البيانات,db,,
+Dataset,مجموعة البيانات,db,,
+Collection (of records),المجموعة,db,if Group also shown: التجميعة,
+Entry (CMS),مدخل,db,,منشور
+Freeze / Unfreeze column,تثبيت العمود / إلغاء تثبيت العمود,db,,تجميد
+NULL,NULL,db,keep Latin,فارغ
+Asset,الأصل,finance,plural الأصول,
+Liabilities,الالتزامات,finance,خصوم reads as discounts/opponents,الخصوم
+Equity (asset class),الأسهم,finance,accounting sense: حقوق الملكية,حقوق الملكية (asset class)
+Split (stock),تقسيم السهم,finance,Splits = تقسيمات الأسهم,تجزئة
+Split ratio,نسبة تقسيم السهم,finance,تجزئة = hash,نسبة تجزئة السهم
+Dividend,توزيعات الأرباح,finance,,التوزيعات (alone)
+Allocation,التوزيع,finance,Portfolio allocation = توزيع أصول المحفظة,التوزيعات
+Holding,الحيازة,finance,Close holding = إغلاق المركز,
+Balance,الرصيد,finance,,التوازن
+Cash balance,الرصيد النقدي,finance,,
+Net worth,صافي الثروة,finance,,
+Buying power,القوة الشرائية,finance,,
+Benchmark,المؤشر المرجعي,finance,,
+Performance,الأداء,finance,annualized = على أساس سنوي,
+Return (yield),العائد,finance,,
+Currency / Exchange rate,العملة / سعر الصرف,finance,,
+Year to date,منذ بداية السنة,finance,,منذ بداية العام (mixed)
+Personal finance,الإدارة المالية الشخصية,finance,التمويل reads as loans,التمويل الشخصي
+Market data,بيانات السوق,finance,,
+Buy / Sell,شراء / بيع,finance,,
+Billing,الفوترة,finance,,
+Subscription,الاشتراك,finance,,
+Plan (pricing),الباقة,finance,,الخطة
+Credits (prepaid),الرصيد,finance,,الاعتمادات
+Coupon,القسيمة,finance,,الكوبون
+Redeem,استخدام,finance,coupon/code,تفعيل
+Refund,استرداد المبلغ,finance,,
+Cart,سلة التسوق,shop,short: السلة,العربة
+Add to cart,إضافة إلى السلة,shop,,
+Checkout,إتمام الشراء,shop,,الدفع (alone)
+Shipping,الشحن,shop,shipment = الشحنة,
+Customer,العميل,shop,,الزبون
+Store / Storefront,المتجر,shop,,
+In stock / Out of stock,متوفر / نفد من المخزون,shop,,
+Wishlist,قائمة الأمنيات,shop,,
+Return (product),الإرجاع,shop,,
+Vendor / Seller,البائع,shop,,
+Billing address,عنوان الفوترة,shop,,
+Payment method,طريقة الدفع,shop,,
+SKU,SKU,shop,keep Latin,
+Subtask,مهمة فرعية,pm,,
+Work item,عنصر عمل,pm,indefinite in labels,
+Parent (item),الأصل,pm,,الأب; الأم
+Epic,إيبك,pm,plural إيبكات; dual إيبكان,ملحمة
+Sprint,السبرنت (Sprint),pm,,سباق
+Cycle,الدورة,pm,,
+Module,الوحدة,pm,,
+Milestone,المعلم الرئيسي,pm,,
+Backlog,قائمة الانتظار,pm,,المتراكم
+Roadmap,خارطة الطريق,pm,,
+Timeline,الخط الزمني,pm,,
+Assign / Assignee,إسناد / المسنَد إليه,pm,,تعيين (for assign)
+Due date,تاريخ الاستحقاق,pm,,الموعد النهائي
+Estimate,التقدير,pm,,
+Watcher,المتابع,pm,,
+Workspace,مساحة العمل,pm,,
+Integrations,التكاملات,pm,,عمليات التكامل
+Workflow,سير العمل,pm,,تدفق العمل
+Schedule,الجدولة,pm,timetable = الجدول الزمني,
+Run (noun),عملية تشغيل,pm,button: تشغيل,جري
+Execution / Interpretation (run),تنفيذ,pm,,تفسير
+Discard changes,تجاهل التغييرات,pm,unsaved edits only,
+Discard (saved data),حذف / التخلص من,pm,data is deleted,تجاهل
+Model,النموذج,ai,,الموديل
+Provider,المزوّد,ai,plural المزوّدون,
+Prompt,الموجّه,ai,system prompt = موجّه النظام,مطالبة; البرومبت
+Agent (AI),الوكيل,ai,,العميل
+Assistant,المساعد,ai,,
+Chat / Conversation,المحادثة,ai,,الدردشة
+Thread (chat),سلسلة الرسائل,ai,,خيط
+Token (LLM),رمز,ai,plural رموز; Latin in parentheses once,توكن
+Context window,نافذة السياق,ai,,
+Temperature,درجة الحرارة (Temperature),ai,,
+Embedding,التضمين,ai,Index model = نموذج التضمين,
+Knowledge base,قاعدة المعرفة,ai,,
+Chunk,مقطع,ai,,قطعة
+Rerank,إعادة الترتيب,ai,,
+Vector database,قاعدة بيانات المتجهات,ai,,
+Fine-tuning,الضبط الدقيق,ai,,
+Inference,الاستدلال,ai,,
+Node (workflow/graph),العقدة,ai,plural العُقد,
+Tool call,استدعاء أداة,ai,,
+Hallucination,الهلوسة,ai,,
+Proxy,الوكيل,net,if app has an agent: البروكسي,
+Proxy group,مجموعة الوكلاء,net,,
+Global (routing mode),شامل,net,عام = general/public,عام
+Direct / Rule (modes),مباشر / القواعد,net,,
+Server,الخادم,net,,السيرفر
+Client (network/OAuth),العميل,net,,
+Core / Kernel,النواة,net,,
+IP address,عنوان IP,net,,
+Port,المنفذ,net,,البورت
+Domain,النطاق,net,,الدومين
+Resolve (DNS),تحليل,net,,حلّ
+Certificate,الشهادة,net,feminine: تنتهي صلاحيتها,
+Latency,زمن الاستجابة,net,delay test = اختبار زمن الاستجابة,التأخير
+Bandwidth,عرض النطاق,net,,
+Throughput,معدل النقل,net,,الإنتاجية
+Inbound / Outbound,الوارد / الصادر,net,,
+Upload / Download speed,سرعة الرفع / سرعة التنزيل,net,,

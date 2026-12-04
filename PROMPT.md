@@ -17,7 +17,7 @@ STEP 2 - Translation (if the project has locale files).
   - Same keys as the English source, placeholders ({{x}}, %s, {0}, tags) unchanged and in a sensible position.
   - Build a context pack BEFORE translating. For every key (or small group of keys) collect: the call site (file and line), the UI element (button, title, tooltip, error, menu, aria-label), the screen or component it appears on, the neighbouring keys of the same screen (the strings shown right before and after it), and any key that is concatenated with others into one sentence (fragments, count + noun, "{x} of {y}"). Group keys by screen or namespace, not alphabetically, so related strings are translated together.
   - Read the surrounding code, not only the matching line: how the value is rendered, whether it is a label, a sentence fragment or a full sentence, whether it is truncated, and which strings appear next to it on screen. When two keys share an English word, check each place separately.
-  - Start with a small glossary for the project (reuse GLOSSARY.csv only where the context matches) and apply it everywhere. Follow STYLE-GUIDE.md.
+  - Start with a small glossary for the project (reuse GLOSSARY.csv only where the context matches) and apply it everywhere. Follow STYLE-GUIDE.md (never use a term from the GLOSSARY.csv "avoid" column) and run RULES-CHECKLIST.md before finishing.
   - If the app can be run, look at the Arabic UI before you finish and fix strings that read badly in place.
   - Keep brand names and code in Latin letters.
   - Arabic has six plural forms (zero, one, two, few, many, other). Use the project's plural mechanism or CLDR; never put a singular noun after a variable count outside plural keys.
