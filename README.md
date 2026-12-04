@@ -8,7 +8,7 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 
 ## Contributions
 
-51 pull requests, 9 merged.
+52 pull requests, 9 merged.
 
 | Project | What | PR | Status |
 |---|---|---|---|
@@ -63,3 +63,4 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 | [PicGo-Core](https://github.com/PicGo/PicGo-Core) | Arabic translation for the CLI and upload messages | [#211](https://github.com/PicGo/PicGo-Core/pull/211) | Open |
 | [padloc](https://github.com/padloc/padloc) | Arabic translation (password manager) | [#835](https://github.com/padloc/padloc/pull/835) | Open |
 | [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | RTL follow-ups and Arabic font | [#4895](https://github.com/dgtlmoon/changedetection.io/pull/4895) | Open |
+| [ant-design-pro](https://github.com/ant-design/ant-design-pro) | Arabic locale with RTL layout and font | [#11998](https://github.com/ant-design/ant-design-pro/pull/11998) | Open |

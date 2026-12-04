@@ -253,5 +253,10 @@
   "repo": "dgtlmoon/changedetection.io",
   "pr": 4895,
   "what": "RTL follow-ups and Arabic font"
+ },
+ {
+  "repo": "ant-design/ant-design-pro",
+  "pr": 11998,
+  "what": "Arabic locale with RTL layout and font"
  }
 ]
