@@ -238,5 +238,10 @@
   "repo": "vbenjs/vue-vben-admin",
   "pr": 8547,
   "what": "Arabic language pack and font stack"
+ },
+ {
+  "repo": "PicGo/PicGo-Core",
+  "pr": 211,
+  "what": "Arabic translation for the CLI and upload messages"
  }
 ]
