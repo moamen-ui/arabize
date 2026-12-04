@@ -283,5 +283,10 @@
   "repo": "mayswind/ezbookkeeping",
   "pr": 788,
   "what": "Arabic translation"
+ },
+ {
+  "repo": "tw93/MiaoYan",
+  "pr": 592,
+  "what": "Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms)"
  }
 ]
