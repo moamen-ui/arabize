@@ -1,9 +1,9 @@
-# قائمة المساهمات
+# قائمةُ المساهمات
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **54** طلب دمج (PR): **14** مدموج، **39** مفتوح، **1** مغلق بدون دمج.
-القائمة بتتحدّث من GitHub مباشرة عن طريق `python3 scripts/update.py`.
+الإجمالي: **54** طلبُ دمجٍ (PR): **14** مدموج، و**39** مفتوح، و**1** مغلقٌ دون دمج.
+تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
 |---|---|---|---|---|
@@ -62,4 +62,4 @@
 | [pro-components](https://github.com/ant-design/pro-components) | ترجمة | Arabic locale for ProLayout setting drawer | [#9821](https://github.com/ant-design/pro-components/pull/9821) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 
-عايز تضيف مشروع للقائمة؟ شوف [دليل المشاركة](CONTRIBUTING.md).
+تريد إضافةَ مشروعٍ إلى القائمة؟ راجعْ [دليل المشاركة](CONTRIBUTING.md).
