@@ -273,5 +273,10 @@
   "repo": "mui/mui-x",
   "pr": 24417,
   "what": "Arabic locale for Date and Time Pickers, plus Data Grid and Scheduler gaps"
+ },
+ {
+  "repo": "plainhub/plain-app",
+  "pr": 391,
+  "what": "Arabic translation for the Android app (values-ar, six plural forms)"
  }
 ]
