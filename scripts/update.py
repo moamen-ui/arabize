@@ -106,7 +106,7 @@ README_AR = f"""# تعريب
 ## طريقتنا في الشغل (باختصار)
 
 1. **نقرا سياسة المشروع قبل أي حاجة**: ملفات المساهمة، وسياسة الذكاء الاصطناعي، والـCLA/DCO. لو المشروع بيمنع الـPRs المكتوبة بمساعدة AI، بنحترم ده ومنفتحش PR.
-2. **ننافس على القيمة مش على العدد**: مشاريع حقيقية ليها مستخدمين، مش أي مشروع.
+2. **ننافس على القيمة مش على العدد**: مشاريع حقيقية ليها مستخدمين، مش أي مشروع. ومبنشتغلش على مشاريع الموسيقى والأفلام والستريمنج.
 3. **نكشف استخدام الذكاء الاصطناعي بصراحة** في كل PR، وما نقولش إننا راجعنا أو جرّبنا حاجة ما عملناهاش.
 4. **الـRTL بخصائص CSS المنطقية** (`margin-inline-start` بدل `margin-left`)، مش بملف CSS منفصل لليمين.
 5. **صور اختبار** على كل PR فيه واجهة، لأن الـRTL لازم يتشاف.
@@ -145,7 +145,7 @@ I am Moamen (moamen-ui), a frontend developer. The goal is **100 merged pull req
 ## How we work (short)
 
 1. **Read the project's policy first**: contribution files, AI policy, CLA/DCO. If a project forbids AI-assisted PRs, we respect that and do not open one.
-2. **Value over count**: real projects with real users.
+2. **Value over count**: real projects with real users. We do not work on music, movie or streaming projects.
 3. **Disclose AI use honestly** in every PR. Never claim a review or test that did not happen.
 4. **RTL with CSS logical properties** (`margin-inline-start`, not `margin-left`), not a separate RTL stylesheet.
 5. **Screenshots** of our testing on every UI PR. RTL has to be seen.

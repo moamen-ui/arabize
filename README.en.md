@@ -42,7 +42,7 @@ I am Moamen (moamen-ui), a frontend developer. The goal is **100 merged pull req
 ## How we work (short)
 
 1. **Read the project's policy first**: contribution files, AI policy, CLA/DCO. If a project forbids AI-assisted PRs, we respect that and do not open one.
-2. **Value over count**: real projects with real users.
+2. **Value over count**: real projects with real users. We do not work on music, movie or streaming projects.
 3. **Disclose AI use honestly** in every PR. Never claim a review or test that did not happen.
 4. **RTL with CSS logical properties** (`margin-inline-start`, not `margin-left`), not a separate RTL stylesheet.
 5. **Screenshots** of our testing on every UI PR. RTL has to be seen.

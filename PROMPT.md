@@ -8,7 +8,7 @@ Copy the text in the box, give it to your coding assistant, and edit the first l
 Project to localize: <https://github.com/owner/name>
 Goal: add Arabic (ar) translation and/or right-to-left (RTL) support, the way the "taareeb" project does it (https://github.com/moamen-ui/taareeb, see CONTRIBUTING.md).
 
-STEP 0 - Policy gate (do this before writing any code). Read, in this order:
+STEP 0 - Policy gate (do this before writing any code). First, our rule: do not work on music, movie or streaming projects; tell me and stop if the project is one. Then read, in this order:
   CONTRIBUTING.md, AGENTS.md, CLAUDE.md, .github/pull_request_template.md, CODE_OF_CONDUCT.md, README sections about contributing or translations, and any AI or "generated content" policy; check for a CLA or DCO requirement; search open and closed issues and PRs for "arabic", "ar", "rtl", "i18n", "translation".
   Then write me a short report: does the project accept AI-assisted contributions? Does it want an issue first? Is there an existing Arabic effort? Which format must the PR follow (title, commit style, disclosure wording, branch target)?
   STOP and tell me if: AI-assisted PRs are forbidden, the policy asks for "own words" or human-written text, a CLA must be signed (I sign it myself, never you), or someone already works on Arabic. Do not open anything in those cases. If an issue must come first, draft the issue text for me instead of the PR.

@@ -13,6 +13,7 @@
 3. **دوّر على issue أو PR مفتوح** عن نفس اللغة، عشان ما نكرّرش شغل.
 4. **المشروع الكبير أو اللي بيطلب نقاش الأول**: افتح issue قبل الـPR.
 5. ابدأ بمشروع ليه قيمة: مستخدمين، نشاط، ومشرفين بيردوا.
+6. **قاعدة عندنا:** منشتغلش على مشاريع الموسيقى والأفلام والستريمنج.
 
 ### في الترجمة
 - نفس المفاتيح بالظبط زي الملف الإنجليزي، ونفس الـplaceholders (`{{name}}`, `%s`, `{0}`...) من غير تغيير.
@@ -62,6 +63,7 @@ We help open source projects with real users become available in Arabic: transla
 3. **Search for an open issue or PR** for the same language to avoid duplicate work.
 4. **Large projects or ones that ask for discussion first**: open an issue before the PR.
 5. Prefer projects with users, activity and responsive maintainers.
+6. **Our rule:** we do not work on music, movie or streaming projects.
 
 ### Translations
 - Same keys as the English file; placeholders (`{{name}}`, `%s`, `{0}`) unchanged.
