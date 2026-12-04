@@ -218,5 +218,10 @@
   "repo": "labring/FastGPT",
   "pr": 8710,
   "what": "Arabic translation (6,721 keys)"
+ },
+ {
+  "repo": "evershopcommerce/evershop",
+  "pr": 1266,
+  "what": "Arabic translation (e-commerce)"
  }
 ]

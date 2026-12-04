@@ -8,7 +8,7 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 
 ## Contributions
 
-44 pull requests, 5 merged.
+45 pull requests, 7 merged.
 
 | Project | What | PR | Status |
 |---|---|---|---|
@@ -47,12 +47,13 @@ I use AI tools to help prepare the translations and code. I say so in every pull
 | [dbgate](https://github.com/dbgate/dbgate) | Arabic translation (1601 keys) | [#1651](https://github.com/dbgate/dbgate/pull/1651) | Open |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Open |
 | [scriptcat](https://github.com/scriptscat/scriptcat) | Arabic translation | [#1879](https://github.com/scriptscat/scriptcat/pull/1879) | Open |
-| [hextra](https://github.com/imfing/hextra) | Arabic translation | [#1074](https://github.com/imfing/hextra/pull/1074) | Open |
+| [hextra](https://github.com/imfing/hextra) | Arabic translation | [#1074](https://github.com/imfing/hextra/pull/1074) | Merged |
 | [v2rayN](https://github.com/2dust/v2rayN) | Arabic translation (623 keys) | [#10759](https://github.com/2dust/v2rayN/pull/10759) | Open |
 | [Mailu](https://github.com/Mailu/Mailu) | Arabic admin translation | [#4257](https://github.com/Mailu/Mailu/pull/4257) | Open |
 | [jadx](https://github.com/skylot/jadx) | Arabic translation (539 keys) | [#3121](https://github.com/skylot/jadx/pull/3121) | Open |
-| [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | Arabic translation (1502 strings) | [#4885](https://github.com/dgtlmoon/changedetection.io/pull/4885) | Open |
+| [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | Arabic translation (1502 strings) | [#4885](https://github.com/dgtlmoon/changedetection.io/pull/4885) | Merged |
 | [decap-cms](https://github.com/decaporg/decap-cms) | Arabic translation (289 keys) | [#8115](https://github.com/decaporg/decap-cms/pull/8115) | Open |
 | [massCode](https://github.com/massCodeIO/massCode) | Arabic translation (2312 keys) | [#1013](https://github.com/massCodeIO/massCode/pull/1013) | Open |
 | [nocobase](https://github.com/nocobase/nocobase) | Arabic locale for v3 (language switcher, audit labels) | [#11854](https://github.com/nocobase/nocobase/pull/11854) | Open |
 | [FastGPT](https://github.com/labring/FastGPT) | Arabic translation (6,721 keys) | [#8710](https://github.com/labring/FastGPT/pull/8710) | Open |
+| [evershop](https://github.com/evershopcommerce/evershop) | Arabic translation (e-commerce) | [#1266](https://github.com/evershopcommerce/evershop/pull/1266) | Open |
