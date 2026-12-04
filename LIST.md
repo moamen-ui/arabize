@@ -2,13 +2,15 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **55** طلبُ دمجٍ (PR): **15** مدموج، و**39** مفتوح، و**1** مغلقٌ دون دمج.
+الإجمالي: **55** طلبُ دمجٍ (PR): **18** مدموج، و**35** مفتوح، و**2** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
 |---|---|---|---|---|
 | [docmd](https://github.com/docmd-io/docmd) | ترجمة | Arabic UI translation | [#316](https://github.com/docmd-io/docmd/pull/316) | مدموج |
 | [docmd](https://github.com/docmd-io/docmd) | توثيق | Arabic README | [#317](https://github.com/docmd-io/docmd/pull/317) | مدموج |
+| [docmd](https://github.com/docmd-io/docmd) | دعم RTL | CSS logical properties and Arabic font for RTL | [#318](https://github.com/docmd-io/docmd/pull/318) | مدموج |
+| [docmd](https://github.com/docmd-io/docmd) | دعم RTL | Fix RTL dir attribute escaping (RTL did not work on pages) | [#319](https://github.com/docmd-io/docmd/pull/319) | مدموج |
 | [dozzle](https://github.com/amir20/dozzle) | ترجمة | Arabic translation with CLDR plural rule | [#5782](https://github.com/amir20/dozzle/pull/5782) | مدموج |
 | [editor](https://github.com/mdx-editor/editor) | ترجمة | Arabic translation | [#1005](https://github.com/mdx-editor/editor/pull/1005) | مدموج |
 | [django-jazzmin](https://github.com/farridav/django-jazzmin) | ترجمة | Arabic translation | [#705](https://github.com/farridav/django-jazzmin/pull/705) | مدموج |
@@ -17,6 +19,7 @@
 | [editor](https://github.com/mdx-editor/editor) | دعم RTL | RTL fixes: toolbar and popups direction, table cells, code block | [#1006](https://github.com/mdx-editor/editor/pull/1006) | مدموج |
 | [hextra](https://github.com/imfing/hextra) | ترجمة | Arabic translation | [#1074](https://github.com/imfing/hextra/pull/1074) | مدموج |
 | [v2rayN](https://github.com/2dust/v2rayN) | ترجمة | Arabic translation (623 keys) | [#10759](https://github.com/2dust/v2rayN/pull/10759) | مدموج |
+| [Mailu](https://github.com/Mailu/Mailu) | ترجمة | Arabic admin translation | [#4257](https://github.com/Mailu/Mailu/pull/4257) | مدموج |
 | [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | ترجمة | Arabic translation (1502 strings) | [#4885](https://github.com/dgtlmoon/changedetection.io/pull/4885) | مدموج |
 | [Wox](https://github.com/Wox-launcher/Wox) | ترجمة | Arabic language pack (3,758 keys) | [#4783](https://github.com/Wox-launcher/Wox/pull/4783) | مدموج |
 | [clash-party](https://github.com/mihomo-party-org/clash-party) | ترجمة | Arabic translation (921 keys) | [#2341](https://github.com/mihomo-party-org/clash-party/pull/2341) | مدموج |
@@ -32,8 +35,6 @@
 | [plane](https://github.com/makeplane/plane) | ترجمة | Arabic translation | [#10473](https://github.com/makeplane/plane/pull/10473) | مفتوح |
 | [bytebase](https://github.com/bytebase/bytebase) | ترجمة | Arabic translation | [#22329](https://github.com/bytebase/bytebase/pull/22329) | مفتوح |
 | [dyad](https://github.com/dyad-sh/dyad) | ترجمة | Arabic translation | [#5117](https://github.com/dyad-sh/dyad/pull/5117) | مفتوح |
-| [docmd](https://github.com/docmd-io/docmd) | دعم RTL | CSS logical properties and Arabic font for RTL | [#318](https://github.com/docmd-io/docmd/pull/318) | مفتوح |
-| [docmd](https://github.com/docmd-io/docmd) | دعم RTL | Fix RTL dir attribute escaping (RTL did not work on pages) | [#319](https://github.com/docmd-io/docmd/pull/319) | مفتوح |
 | [maxun](https://github.com/getmaxun/maxun) | ترجمة | Arabic translation | [#1327](https://github.com/getmaxun/maxun/pull/1327) | مفتوح |
 | [metacubexd](https://github.com/MetaCubeX/metacubexd) | ترجمة | Arabic translation | [#2297](https://github.com/MetaCubeX/metacubexd/pull/2297) | مفتوح |
 | [vscode-project-manager](https://github.com/alefragnani/vscode-project-manager) | ترجمة | Arabic localization | [#1011](https://github.com/alefragnani/vscode-project-manager/pull/1011) | مفتوح |
@@ -46,9 +47,7 @@
 | [web-clipper](https://github.com/webclipper/web-clipper) | ترجمة | Arabic translation | [#1371](https://github.com/webclipper/web-clipper/pull/1371) | مفتوح |
 | [vimium-c](https://github.com/gdh1995/vimium-c) | توثيق | Arabic translation and README | [#1476](https://github.com/gdh1995/vimium-c/pull/1476) | مفتوح |
 | [dbgate](https://github.com/dbgate/dbgate) | ترجمة | Arabic translation (1601 keys) | [#1651](https://github.com/dbgate/dbgate/pull/1651) | مفتوح |
-| [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مفتوح |
 | [scriptcat](https://github.com/scriptscat/scriptcat) | ترجمة | Arabic translation | [#1879](https://github.com/scriptscat/scriptcat/pull/1879) | مفتوح |
-| [Mailu](https://github.com/Mailu/Mailu) | ترجمة | Arabic admin translation | [#4257](https://github.com/Mailu/Mailu/pull/4257) | مفتوح |
 | [jadx](https://github.com/skylot/jadx) | ترجمة | Arabic translation (539 keys) | [#3121](https://github.com/skylot/jadx/pull/3121) | مفتوح |
 | [decap-cms](https://github.com/decaporg/decap-cms) | ترجمة | Arabic translation (289 keys) | [#8115](https://github.com/decaporg/decap-cms/pull/8115) | مفتوح |
 | [massCode](https://github.com/massCodeIO/massCode) | ترجمة | Arabic translation (2312 keys) | [#1013](https://github.com/massCodeIO/massCode/pull/1013) | مفتوح |
@@ -62,5 +61,6 @@
 | [pro-components](https://github.com/ant-design/pro-components) | ترجمة | Arabic locale for ProLayout setting drawer | [#9821](https://github.com/ant-design/pro-components/pull/9821) | مفتوح |
 | [mui-x](https://github.com/mui/mui-x) | ترجمة | Arabic locale for Date and Time Pickers, plus Data Grid and Scheduler gaps | [#24417](https://github.com/mui/mui-x/pull/24417) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
+| [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 
 تريد إضافةَ مشروعٍ إلى القائمة؟ راجعْ [دليل المشاركة](CONTRIBUTING.md).

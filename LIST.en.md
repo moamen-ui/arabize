@@ -2,13 +2,15 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **55** pull requests: **15** merged, **39** open, **1** closed without merge.
+Total: **55** pull requests: **18** merged, **35** open, **2** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
 |---|---|---|---|---|
 | [docmd](https://github.com/docmd-io/docmd) | Translation | Arabic UI translation | [#316](https://github.com/docmd-io/docmd/pull/316) | Merged |
 | [docmd](https://github.com/docmd-io/docmd) | Docs | Arabic README | [#317](https://github.com/docmd-io/docmd/pull/317) | Merged |
+| [docmd](https://github.com/docmd-io/docmd) | RTL | CSS logical properties and Arabic font for RTL | [#318](https://github.com/docmd-io/docmd/pull/318) | Merged |
+| [docmd](https://github.com/docmd-io/docmd) | RTL | Fix RTL dir attribute escaping (RTL did not work on pages) | [#319](https://github.com/docmd-io/docmd/pull/319) | Merged |
 | [dozzle](https://github.com/amir20/dozzle) | Translation | Arabic translation with CLDR plural rule | [#5782](https://github.com/amir20/dozzle/pull/5782) | Merged |
 | [editor](https://github.com/mdx-editor/editor) | Translation | Arabic translation | [#1005](https://github.com/mdx-editor/editor/pull/1005) | Merged |
 | [django-jazzmin](https://github.com/farridav/django-jazzmin) | Translation | Arabic translation | [#705](https://github.com/farridav/django-jazzmin/pull/705) | Merged |
@@ -17,6 +19,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [editor](https://github.com/mdx-editor/editor) | RTL | RTL fixes: toolbar and popups direction, table cells, code block | [#1006](https://github.com/mdx-editor/editor/pull/1006) | Merged |
 | [hextra](https://github.com/imfing/hextra) | Translation | Arabic translation | [#1074](https://github.com/imfing/hextra/pull/1074) | Merged |
 | [v2rayN](https://github.com/2dust/v2rayN) | Translation | Arabic translation (623 keys) | [#10759](https://github.com/2dust/v2rayN/pull/10759) | Merged |
+| [Mailu](https://github.com/Mailu/Mailu) | Translation | Arabic admin translation | [#4257](https://github.com/Mailu/Mailu/pull/4257) | Merged |
 | [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | Translation | Arabic translation (1502 strings) | [#4885](https://github.com/dgtlmoon/changedetection.io/pull/4885) | Merged |
 | [Wox](https://github.com/Wox-launcher/Wox) | Translation | Arabic language pack (3,758 keys) | [#4783](https://github.com/Wox-launcher/Wox/pull/4783) | Merged |
 | [clash-party](https://github.com/mihomo-party-org/clash-party) | Translation | Arabic translation (921 keys) | [#2341](https://github.com/mihomo-party-org/clash-party/pull/2341) | Merged |
@@ -32,8 +35,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [plane](https://github.com/makeplane/plane) | Translation | Arabic translation | [#10473](https://github.com/makeplane/plane/pull/10473) | Open |
 | [bytebase](https://github.com/bytebase/bytebase) | Translation | Arabic translation | [#22329](https://github.com/bytebase/bytebase/pull/22329) | Open |
 | [dyad](https://github.com/dyad-sh/dyad) | Translation | Arabic translation | [#5117](https://github.com/dyad-sh/dyad/pull/5117) | Open |
-| [docmd](https://github.com/docmd-io/docmd) | RTL | CSS logical properties and Arabic font for RTL | [#318](https://github.com/docmd-io/docmd/pull/318) | Open |
-| [docmd](https://github.com/docmd-io/docmd) | RTL | Fix RTL dir attribute escaping (RTL did not work on pages) | [#319](https://github.com/docmd-io/docmd/pull/319) | Open |
 | [maxun](https://github.com/getmaxun/maxun) | Translation | Arabic translation | [#1327](https://github.com/getmaxun/maxun/pull/1327) | Open |
 | [metacubexd](https://github.com/MetaCubeX/metacubexd) | Translation | Arabic translation | [#2297](https://github.com/MetaCubeX/metacubexd/pull/2297) | Open |
 | [vscode-project-manager](https://github.com/alefragnani/vscode-project-manager) | Translation | Arabic localization | [#1011](https://github.com/alefragnani/vscode-project-manager/pull/1011) | Open |
@@ -46,9 +47,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [web-clipper](https://github.com/webclipper/web-clipper) | Translation | Arabic translation | [#1371](https://github.com/webclipper/web-clipper/pull/1371) | Open |
 | [vimium-c](https://github.com/gdh1995/vimium-c) | Docs | Arabic translation and README | [#1476](https://github.com/gdh1995/vimium-c/pull/1476) | Open |
 | [dbgate](https://github.com/dbgate/dbgate) | Translation | Arabic translation (1601 keys) | [#1651](https://github.com/dbgate/dbgate/pull/1651) | Open |
-| [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Open |
 | [scriptcat](https://github.com/scriptscat/scriptcat) | Translation | Arabic translation | [#1879](https://github.com/scriptscat/scriptcat/pull/1879) | Open |
-| [Mailu](https://github.com/Mailu/Mailu) | Translation | Arabic admin translation | [#4257](https://github.com/Mailu/Mailu/pull/4257) | Open |
 | [jadx](https://github.com/skylot/jadx) | Translation | Arabic translation (539 keys) | [#3121](https://github.com/skylot/jadx/pull/3121) | Open |
 | [decap-cms](https://github.com/decaporg/decap-cms) | Translation | Arabic translation (289 keys) | [#8115](https://github.com/decaporg/decap-cms/pull/8115) | Open |
 | [massCode](https://github.com/massCodeIO/massCode) | Translation | Arabic translation (2312 keys) | [#1013](https://github.com/massCodeIO/massCode/pull/1013) | Open |
@@ -62,5 +61,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [pro-components](https://github.com/ant-design/pro-components) | Translation | Arabic locale for ProLayout setting drawer | [#9821](https://github.com/ant-design/pro-components/pull/9821) | Open |
 | [mui-x](https://github.com/mui/mui-x) | Translation | Arabic locale for Date and Time Pickers, plus Data Grid and Scheduler gaps | [#24417](https://github.com/mui/mui-x/pull/24417) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
+| [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 
 Want to add a project to the list? See the [contributing guide](CONTRIBUTING.md).
