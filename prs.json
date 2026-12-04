@@ -278,5 +278,10 @@
   "repo": "plainhub/plain-app",
   "pr": 391,
   "what": "Arabic translation for the Android app (values-ar, six plural forms)"
+ },
+ {
+  "repo": "mayswind/ezbookkeeping",
+  "pr": 788,
+  "what": "Arabic translation"
  }
 ]
