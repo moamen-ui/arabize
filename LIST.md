@@ -1,0 +1,65 @@
+# قائمة المساهمات
+
+[English](LIST.en.md) · [الرئيسية](README.md)
+
+الإجمالي: **54** طلب دمج (PR): **14** مدموج، **39** مفتوح، **1** مغلق بدون دمج.
+القائمة بتتحدّث من GitHub مباشرة عن طريق `python3 scripts/update.py`.
+
+| المشروع | النوع | التفاصيل | الـPR | الحالة |
+|---|---|---|---|---|
+| [docmd](https://github.com/docmd-io/docmd) | ترجمة | Arabic UI translation | [#316](https://github.com/docmd-io/docmd/pull/316) | مدموج |
+| [docmd](https://github.com/docmd-io/docmd) | توثيق | Arabic README | [#317](https://github.com/docmd-io/docmd/pull/317) | مدموج |
+| [dozzle](https://github.com/amir20/dozzle) | ترجمة | Arabic translation with CLDR plural rule | [#5782](https://github.com/amir20/dozzle/pull/5782) | مدموج |
+| [editor](https://github.com/mdx-editor/editor) | ترجمة | Arabic translation | [#1005](https://github.com/mdx-editor/editor/pull/1005) | مدموج |
+| [django-jazzmin](https://github.com/farridav/django-jazzmin) | ترجمة | Arabic translation | [#705](https://github.com/farridav/django-jazzmin/pull/705) | مدموج |
+| [PicGo](https://github.com/Molunerfinn/PicGo) | ترجمة | Arabic translation | [#1470](https://github.com/Molunerfinn/PicGo/pull/1470) | مدموج |
+| [PicGo](https://github.com/Molunerfinn/PicGo) | دعم RTL | RTL layout support (logical utilities, dir and lang, Arabic font) | [#1471](https://github.com/Molunerfinn/PicGo/pull/1471) | مدموج |
+| [hextra](https://github.com/imfing/hextra) | ترجمة | Arabic translation | [#1074](https://github.com/imfing/hextra/pull/1074) | مدموج |
+| [v2rayN](https://github.com/2dust/v2rayN) | ترجمة | Arabic translation (623 keys) | [#10759](https://github.com/2dust/v2rayN/pull/10759) | مدموج |
+| [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | ترجمة | Arabic translation (1502 strings) | [#4885](https://github.com/dgtlmoon/changedetection.io/pull/4885) | مدموج |
+| [Wox](https://github.com/Wox-launcher/Wox) | ترجمة | Arabic language pack (3,758 keys) | [#4783](https://github.com/Wox-launcher/Wox/pull/4783) | مدموج |
+| [clash-party](https://github.com/mihomo-party-org/clash-party) | ترجمة | Arabic translation (921 keys) | [#2341](https://github.com/mihomo-party-org/clash-party/pull/2341) | مدموج |
+| [PicGo-Core](https://github.com/PicGo/PicGo-Core) | ترجمة | Arabic translation for the CLI and upload messages | [#211](https://github.com/PicGo/PicGo-Core/pull/211) | مدموج |
+| [PicGo](https://github.com/Molunerfinn/PicGo) | دعم RTL | RTL: DirectionProvider and LTR URL/key fields | [#1472](https://github.com/Molunerfinn/PicGo/pull/1472) | مدموج |
+| [rtlcss](https://github.com/MohammadYounes/rtlcss) | دعم RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | مفتوح |
+| [paraglide-js](https://github.com/generaltranslation/paraglide-js) | دعم RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | مفتوح |
+| [suroi](https://github.com/HasangerGames/suroi) | ترجمة | Arabic translation | [#538](https://github.com/HasangerGames/suroi/pull/538) | مفتوح |
+| [ToolJet](https://github.com/ToolJet/ToolJet) | ترجمة | Arabic translation | [#19391](https://github.com/ToolJet/ToolJet/pull/19391) | مفتوح |
+| [Skosmos](https://github.com/NatLibFi/Skosmos) | دعم RTL | Right-to-left text direction support | [#2148](https://github.com/NatLibFi/Skosmos/pull/2148) | مفتوح |
+| [ghostfolio](https://github.com/ghostfolio/ghostfolio) | ترجمة | Arabic translation | [#8517](https://github.com/ghostfolio/ghostfolio/pull/8517) | مفتوح |
+| [Resume-Matcher](https://github.com/srbhr/Resume-Matcher) | ترجمة | Arabic translation | [#1106](https://github.com/srbhr/Resume-Matcher/pull/1106) | مفتوح |
+| [plane](https://github.com/makeplane/plane) | ترجمة | Arabic translation | [#10473](https://github.com/makeplane/plane/pull/10473) | مفتوح |
+| [bytebase](https://github.com/bytebase/bytebase) | ترجمة | Arabic translation | [#22329](https://github.com/bytebase/bytebase/pull/22329) | مفتوح |
+| [dyad](https://github.com/dyad-sh/dyad) | ترجمة | Arabic translation | [#5117](https://github.com/dyad-sh/dyad/pull/5117) | مفتوح |
+| [docmd](https://github.com/docmd-io/docmd) | دعم RTL | CSS logical properties and Arabic font for RTL | [#318](https://github.com/docmd-io/docmd/pull/318) | مفتوح |
+| [docmd](https://github.com/docmd-io/docmd) | دعم RTL | Fix RTL dir attribute escaping (RTL did not work on pages) | [#319](https://github.com/docmd-io/docmd/pull/319) | مفتوح |
+| [maxun](https://github.com/getmaxun/maxun) | ترجمة | Arabic translation | [#1327](https://github.com/getmaxun/maxun/pull/1327) | مفتوح |
+| [metacubexd](https://github.com/MetaCubeX/metacubexd) | ترجمة | Arabic translation | [#2297](https://github.com/MetaCubeX/metacubexd/pull/2297) | مفتوح |
+| [vscode-project-manager](https://github.com/alefragnani/vscode-project-manager) | ترجمة | Arabic localization | [#1011](https://github.com/alefragnani/vscode-project-manager/pull/1011) | مفتوح |
+| [kener](https://github.com/rajnandan1/kener) | ترجمة | Arabic translation and count-format fixes | [#960](https://github.com/rajnandan1/kener/pull/960) | مفتوح |
+| [datatable](https://github.com/frappe/datatable) | ترجمة | Arabic translation | [#275](https://github.com/frappe/datatable/pull/275) | مفتوح |
+| [vditor](https://github.com/Vanessa219/vditor) | ترجمة | Arabic translation | [#1954](https://github.com/Vanessa219/vditor/pull/1954) | مفتوح |
+| [cat-catch](https://github.com/xifangczy/cat-catch) | ترجمة | Arabic translation | [#1121](https://github.com/xifangczy/cat-catch/pull/1121) | مفتوح |
+| [SingleFile](https://github.com/gildas-lormeau/SingleFile) | ترجمة | Arabic translation | [#2094](https://github.com/gildas-lormeau/SingleFile/pull/2094) | مفتوح |
+| [CRM](https://github.com/ChurchCRM/CRM) | دعم RTL | RTL setup wizard (dir and isRTL stylesheet, lang follows the page locale) | [#12437](https://github.com/ChurchCRM/CRM/pull/12437) | مفتوح |
+| [editor](https://github.com/mdx-editor/editor) | دعم RTL | RTL fixes: toolbar and popups direction, table cells, code block | [#1006](https://github.com/mdx-editor/editor/pull/1006) | مفتوح |
+| [web-clipper](https://github.com/webclipper/web-clipper) | ترجمة | Arabic translation | [#1371](https://github.com/webclipper/web-clipper/pull/1371) | مفتوح |
+| [vimium-c](https://github.com/gdh1995/vimium-c) | توثيق | Arabic translation and README | [#1476](https://github.com/gdh1995/vimium-c/pull/1476) | مفتوح |
+| [dbgate](https://github.com/dbgate/dbgate) | ترجمة | Arabic translation (1601 keys) | [#1651](https://github.com/dbgate/dbgate/pull/1651) | مفتوح |
+| [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مفتوح |
+| [scriptcat](https://github.com/scriptscat/scriptcat) | ترجمة | Arabic translation | [#1879](https://github.com/scriptscat/scriptcat/pull/1879) | مفتوح |
+| [Mailu](https://github.com/Mailu/Mailu) | ترجمة | Arabic admin translation | [#4257](https://github.com/Mailu/Mailu/pull/4257) | مفتوح |
+| [jadx](https://github.com/skylot/jadx) | ترجمة | Arabic translation (539 keys) | [#3121](https://github.com/skylot/jadx/pull/3121) | مفتوح |
+| [decap-cms](https://github.com/decaporg/decap-cms) | ترجمة | Arabic translation (289 keys) | [#8115](https://github.com/decaporg/decap-cms/pull/8115) | مفتوح |
+| [massCode](https://github.com/massCodeIO/massCode) | ترجمة | Arabic translation (2312 keys) | [#1013](https://github.com/massCodeIO/massCode/pull/1013) | مفتوح |
+| [nocobase](https://github.com/nocobase/nocobase) | ترجمة | Arabic locale for v3 (language switcher, audit labels) | [#11854](https://github.com/nocobase/nocobase/pull/11854) | مفتوح |
+| [FastGPT](https://github.com/labring/FastGPT) | ترجمة | Arabic translation (6,721 keys) | [#8710](https://github.com/labring/FastGPT/pull/8710) | مفتوح |
+| [evershop](https://github.com/evershopcommerce/evershop) | ترجمة | Arabic translation (e-commerce) | [#1266](https://github.com/evershopcommerce/evershop/pull/1266) | مفتوح |
+| [vue-vben-admin](https://github.com/vbenjs/vue-vben-admin) | ترجمة | Arabic language pack and font stack | [#8547](https://github.com/vbenjs/vue-vben-admin/pull/8547) | مفتوح |
+| [padloc](https://github.com/padloc/padloc) | ترجمة | Arabic translation (password manager) | [#835](https://github.com/padloc/padloc/pull/835) | مفتوح |
+| [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | دعم RTL | RTL follow-ups and Arabic font | [#4895](https://github.com/dgtlmoon/changedetection.io/pull/4895) | مفتوح |
+| [ant-design-pro](https://github.com/ant-design/ant-design-pro) | دعم RTL | Arabic locale with RTL layout and font | [#11998](https://github.com/ant-design/ant-design-pro/pull/11998) | مفتوح |
+| [pro-components](https://github.com/ant-design/pro-components) | ترجمة | Arabic locale for ProLayout setting drawer | [#9821](https://github.com/ant-design/pro-components/pull/9821) | مفتوح |
+| [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
+
+عايز تضيف مشروع للقائمة؟ شوف [دليل المشاركة](CONTRIBUTING.md).
