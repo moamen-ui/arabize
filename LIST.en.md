@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **63** pull requests: **19** merged, **42** open, **2** closed without merge.
+Total: **64** pull requests: **19** merged, **43** open, **2** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -68,6 +68,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [hugo-book](https://github.com/alex-shpak/hugo-book) | Translation | Arabic interface translation for the Hugo Book docs theme (i18n/ar.yaml) | [#845](https://github.com/alex-shpak/hugo-book/pull/845) | Open |
 | [apostrophe](https://github.com/apostrophecms/apostrophe) | Translation | Arabic translation of the admin UI and 18 bundled modules (about 1,750 keys, six plural forms) | [#5844](https://github.com/apostrophecms/apostrophe/pull/5844) | Open |
 | [babybuddy](https://github.com/babybuddy/babybuddy) | Translation | Arabic translation | [#1205](https://github.com/babybuddy/babybuddy/pull/1205) | Open |
+| [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Docs | Arabic README | [#640](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/640) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 

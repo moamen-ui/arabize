@@ -313,5 +313,10 @@
   "repo": "babybuddy/babybuddy",
   "pr": 1205,
   "what": "Arabic translation"
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "pr": 640,
+  "what": "Arabic README"
  }
 ]
