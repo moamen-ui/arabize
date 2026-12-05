@@ -323,5 +323,10 @@
   "repo": "AstrBotDevs/AstrBot",
   "pr": 11660,
   "what": "Arabic dashboard locale with RTL"
+ },
+ {
+  "repo": "n4ze3m/page-assist",
+  "pr": 1038,
+  "what": "Complete Arabic locale (259 missing keys, six plural forms)"
  }
 ]

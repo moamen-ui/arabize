@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **65** طلبُ دمجٍ (PR): **19** مدموج، و**44** مفتوح، و**2** مغلقٌ دون دمج.
+الإجمالي: **66** طلبُ دمجٍ (PR): **19** مدموج، و**45** مفتوح، و**2** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -70,6 +70,7 @@
 | [babybuddy](https://github.com/babybuddy/babybuddy) | ترجمة | Arabic translation | [#1205](https://github.com/babybuddy/babybuddy/pull/1205) | مفتوح |
 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | توثيق | Arabic README | [#640](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/640) | مفتوح |
 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | دعم RTL | Arabic dashboard locale with RTL | [#11660](https://github.com/AstrBotDevs/AstrBot/pull/11660) | مفتوح |
+| [page-assist](https://github.com/n4ze3m/page-assist) | ترجمة | Complete Arabic locale (259 missing keys, six plural forms) | [#1038](https://github.com/n4ze3m/page-assist/pull/1038) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 

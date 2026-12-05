@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **65** pull requests: **19** merged, **44** open, **2** closed without merge.
+Total: **66** pull requests: **19** merged, **45** open, **2** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -70,6 +70,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [babybuddy](https://github.com/babybuddy/babybuddy) | Translation | Arabic translation | [#1205](https://github.com/babybuddy/babybuddy/pull/1205) | Open |
 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Docs | Arabic README | [#640](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/640) | Open |
 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | RTL | Arabic dashboard locale with RTL | [#11660](https://github.com/AstrBotDevs/AstrBot/pull/11660) | Open |
+| [page-assist](https://github.com/n4ze3m/page-assist) | Translation | Complete Arabic locale (259 missing keys, six plural forms) | [#1038](https://github.com/n4ze3m/page-assist/pull/1038) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 
