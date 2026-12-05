@@ -8,10 +8,6 @@ An open project to bring open source software to Arabic: UI translations, right-
 
 Many programs people use every day have no Arabic, or have Arabic without correct text direction. We want these programs to be properly usable for Arabic readers.
 
-## Why documentation matters
-
-A translated interface is not enough. When Arabic readers can read a framework's or project's documentation in their mother tongue, they understand it more deeply and more quickly, so they use it more correctly and can help to improve and fix it. Our aim is not only to make a project known in Arabic, but to let people truly grasp it and work with it, so that they get better results. That is why we give documentation and learning guides special care alongside UI translation.
-
 ## The goal
 
 Localize the popular and large projects, and any project likely to be useful to people in general, and submit the work to the upstream projects as complete pull requests that are easy to review.
