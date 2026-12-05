@@ -318,5 +318,10 @@
   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
   "pr": 640,
   "what": "Arabic README"
+ },
+ {
+  "repo": "AstrBotDevs/AstrBot",
+  "pr": 11660,
+  "what": "Arabic dashboard locale with RTL"
  }
 ]
