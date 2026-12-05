@@ -378,5 +378,10 @@
   "repo": "janhq/jan",
   "pr": 9764,
   "what": "Arabic (ar) UI locale (15 namespaces, six plural forms) + CLDR plural lookup in t()"
+ },
+ {
+  "repo": "Notsfsssf/pixez-flutter",
+  "pr": 1464,
+  "what": "Arabic (ar) locale (338 strings), registered in the language list"
  }
 ]
