@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **75** طلبُ دمجٍ (PR): **21** مدموج، و**52** مفتوح، و**2** مغلقٌ دون دمج.
+الإجمالي: **75** طلبُ دمجٍ (PR): **23** مدموج، و**50** مفتوح، و**2** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -26,8 +26,10 @@
 | [clash-party](https://github.com/mihomo-party-org/clash-party) | ترجمة | Arabic translation (921 keys) | [#2341](https://github.com/mihomo-party-org/clash-party/pull/2341) | مدموج |
 | [PicGo-Core](https://github.com/PicGo/PicGo-Core) | ترجمة | Arabic translation for the CLI and upload messages | [#211](https://github.com/PicGo/PicGo-Core/pull/211) | مدموج |
 | [PicGo](https://github.com/Molunerfinn/PicGo) | دعم RTL | RTL: DirectionProvider and LTR URL/key fields | [#1472](https://github.com/Molunerfinn/PicGo/pull/1472) | مدموج |
+| [pro-components](https://github.com/ant-design/pro-components) | ترجمة | Arabic locale for ProLayout setting drawer | [#9821](https://github.com/ant-design/pro-components/pull/9821) | مدموج |
 | [plain-app](https://github.com/plainhub/plain-app) | ترجمة | Arabic translation for the Android app (values-ar, six plural forms) | [#391](https://github.com/plainhub/plain-app/pull/391) | مدموج |
 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | توثيق | Arabic README | [#640](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/640) | مدموج |
+| [kepler.gl](https://github.com/keplergl/kepler.gl) | ترجمة | Arabic (ar) locale (1,120 keys, six plural forms), registered like Russian | [#4660](https://github.com/keplergl/kepler.gl/pull/4660) | مدموج |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | دعم RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | مفتوح |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | دعم RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | مفتوح |
 | [suroi](https://github.com/HasangerGames/suroi) | ترجمة | Arabic translation | [#538](https://github.com/HasangerGames/suroi/pull/538) | مفتوح |
@@ -60,7 +62,6 @@
 | [padloc](https://github.com/padloc/padloc) | ترجمة | Arabic translation (password manager) | [#835](https://github.com/padloc/padloc/pull/835) | مفتوح |
 | [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | دعم RTL | RTL follow-ups and Arabic font | [#4895](https://github.com/dgtlmoon/changedetection.io/pull/4895) | مفتوح |
 | [ant-design-pro](https://github.com/ant-design/ant-design-pro) | دعم RTL | Arabic locale with RTL layout and font | [#11998](https://github.com/ant-design/ant-design-pro/pull/11998) | مفتوح |
-| [pro-components](https://github.com/ant-design/pro-components) | ترجمة | Arabic locale for ProLayout setting drawer | [#9821](https://github.com/ant-design/pro-components/pull/9821) | مفتوح |
 | [mui-x](https://github.com/mui/mui-x) | ترجمة | Arabic locale for Date and Time Pickers, plus Data Grid and Scheduler gaps | [#24417](https://github.com/mui/mui-x/pull/24417) | مفتوح |
 | [ezbookkeeping](https://github.com/mayswind/ezbookkeeping) | ترجمة | Arabic translation | [#788](https://github.com/mayswind/ezbookkeeping/pull/788) | مفتوح |
 | [MiaoYan](https://github.com/tw93/MiaoYan) | ترجمة | Arabic localization for the macOS Markdown editor (ar.lproj, six plural forms) | [#592](https://github.com/tw93/MiaoYan/pull/592) | مفتوح |
@@ -77,7 +78,6 @@
 | [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | ترجمة | New agent skill arabic-text-doctor: checks and fixes hidden Arabic text problems (12 rules, offline tests) | [#1444](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1444) | مفتوح |
 | [solidus](https://github.com/solidusio/solidus) | ترجمة | Arabic (ar) locale for solidus_i18n (2,085 keys, six plural forms) | [#6784](https://github.com/solidusio/solidus/pull/6784) | مفتوح |
 | [dawarich](https://github.com/Freika/dawarich) | ترجمة | Arabic translation (ar locale, six plural forms, Rails framework messages) | [#4107](https://github.com/Freika/dawarich/pull/4107) | مفتوح |
-| [kepler.gl](https://github.com/keplergl/kepler.gl) | ترجمة | Arabic (ar) locale (1,120 keys, six plural forms), registered like Russian | [#4660](https://github.com/keplergl/kepler.gl/pull/4660) | مفتوح |
 | [Invio](https://github.com/kittendevv/Invio) | ترجمة | Arabic (ar) locale (406 UI keys + 52 invoice document labels), registered like Bulgarian | [#208](https://github.com/kittendevv/Invio/pull/208) | مفتوح |
 | [forem](https://github.com/forem/forem) | ترجمة | Arabic (ar) locale (60 files, 5,329 entries, six plural forms), registered in SUPPORTED_LOCALES | [#25134](https://github.com/forem/forem/pull/25134) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
