@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **75** pull requests: **23** merged, **50** open, **2** closed without merge.
+Total: **75** pull requests: **24** merged, **49** open, **2** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -29,6 +29,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [pro-components](https://github.com/ant-design/pro-components) | Translation | Arabic locale for ProLayout setting drawer | [#9821](https://github.com/ant-design/pro-components/pull/9821) | Merged |
 | [plain-app](https://github.com/plainhub/plain-app) | Translation | Arabic translation for the Android app (values-ar, six plural forms) | [#391](https://github.com/plainhub/plain-app/pull/391) | Merged |
 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Docs | Arabic README | [#640](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/640) | Merged |
+| [deepchat](https://github.com/ThinkInAIXYZ/deepchat) | RTL | Arabic UI locale ar-SA (4,745 strings, six plural forms, RTL) + Noto Sans Arabic in own commit | [#2615](https://github.com/ThinkInAIXYZ/deepchat/pull/2615) | Merged |
 | [kepler.gl](https://github.com/keplergl/kepler.gl) | Translation | Arabic (ar) locale (1,120 keys, six plural forms), registered like Russian | [#4660](https://github.com/keplergl/kepler.gl/pull/4660) | Merged |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | Open |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | Open |
@@ -73,7 +74,6 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | RTL | Arabic dashboard locale with RTL | [#11660](https://github.com/AstrBotDevs/AstrBot/pull/11660) | Open |
 | [page-assist](https://github.com/n4ze3m/page-assist) | Translation | Complete Arabic locale (259 missing keys, six plural forms) | [#1038](https://github.com/n4ze3m/page-assist/pull/1038) | Open |
 | [5ire](https://github.com/nanbingxyz/5ire) | Translation | Arabic UI locale (386 keys) + lang/dir, Noto Sans Arabic in own commit | [#484](https://github.com/nanbingxyz/5ire/pull/484) | Open |
-| [deepchat](https://github.com/ThinkInAIXYZ/deepchat) | RTL | Arabic UI locale ar-SA (4,745 strings, six plural forms, RTL) + Noto Sans Arabic in own commit | [#2615](https://github.com/ThinkInAIXYZ/deepchat/pull/2615) | Open |
 | [Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | Translation | Arabic docs: AI Agents section (5 pages + index), served from pages/ | [#839](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/839) | Open |
 | [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | Translation | New agent skill arabic-text-doctor: checks and fixes hidden Arabic text problems (12 rules, offline tests) | [#1444](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1444) | Open |
 | [solidus](https://github.com/solidusio/solidus) | Translation | Arabic (ar) locale for solidus_i18n (2,085 keys, six plural forms) | [#6784](https://github.com/solidusio/solidus/pull/6784) | Open |
