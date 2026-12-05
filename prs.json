@@ -328,5 +328,10 @@
   "repo": "n4ze3m/page-assist",
   "pr": 1038,
   "what": "Complete Arabic locale (259 missing keys, six plural forms)"
+ },
+ {
+  "repo": "nanbingxyz/5ire",
+  "pr": 484,
+  "what": "Arabic UI locale (386 keys) + lang/dir, Noto Sans Arabic in own commit"
  }
 ]
