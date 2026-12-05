@@ -348,5 +348,10 @@
   "repo": "Shubhamsaboo/awesome-llm-apps",
   "pr": 1444,
   "what": "New agent skill arabic-text-doctor: checks and fixes hidden Arabic text problems (12 rules, offline tests)"
+ },
+ {
+  "repo": "solidusio/solidus",
+  "pr": 6784,
+  "what": "Arabic (ar) locale for solidus_i18n (2,085 keys, six plural forms)"
  }
 ]
