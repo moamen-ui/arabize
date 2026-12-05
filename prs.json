@@ -338,5 +338,10 @@
   "repo": "ThinkInAIXYZ/deepchat",
   "pr": 2615,
   "what": "Arabic UI locale ar-SA (4,745 strings, six plural forms, RTL) + Noto Sans Arabic in own commit"
+ },
+ {
+  "repo": "dair-ai/Prompt-Engineering-Guide",
+  "pr": 839,
+  "what": "Arabic docs: AI Agents section (5 pages + index), served from pages/"
  }
 ]

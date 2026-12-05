@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **68** pull requests: **19** merged, **47** open, **2** closed without merge.
+Total: **69** pull requests: **20** merged, **47** open, **2** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -26,6 +26,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [clash-party](https://github.com/mihomo-party-org/clash-party) | Translation | Arabic translation (921 keys) | [#2341](https://github.com/mihomo-party-org/clash-party/pull/2341) | Merged |
 | [PicGo-Core](https://github.com/PicGo/PicGo-Core) | Translation | Arabic translation for the CLI and upload messages | [#211](https://github.com/PicGo/PicGo-Core/pull/211) | Merged |
 | [PicGo](https://github.com/Molunerfinn/PicGo) | RTL | RTL: DirectionProvider and LTR URL/key fields | [#1472](https://github.com/Molunerfinn/PicGo/pull/1472) | Merged |
+| [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Docs | Arabic README | [#640](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/640) | Merged |
 | [rtlcss](https://github.com/MohammadYounes/rtlcss) | RTL | Fix RTL flipping inside at-rules | [#376](https://github.com/MohammadYounes/rtlcss/pull/376) | Open |
 | [paraglide-js](https://github.com/generaltranslation/paraglide-js) | RTL | Fix text direction for script subtags (RTL) | [#934](https://github.com/generaltranslation/paraglide-js/pull/934) | Open |
 | [suroi](https://github.com/HasangerGames/suroi) | Translation | Arabic translation | [#538](https://github.com/HasangerGames/suroi/pull/538) | Open |
@@ -68,11 +69,11 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [hugo-book](https://github.com/alex-shpak/hugo-book) | Translation | Arabic interface translation for the Hugo Book docs theme (i18n/ar.yaml) | [#845](https://github.com/alex-shpak/hugo-book/pull/845) | Open |
 | [apostrophe](https://github.com/apostrophecms/apostrophe) | Translation | Arabic translation of the admin UI and 18 bundled modules (about 1,750 keys, six plural forms) | [#5844](https://github.com/apostrophecms/apostrophe/pull/5844) | Open |
 | [babybuddy](https://github.com/babybuddy/babybuddy) | Translation | Arabic translation | [#1205](https://github.com/babybuddy/babybuddy/pull/1205) | Open |
-| [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Docs | Arabic README | [#640](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/640) | Open |
 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | RTL | Arabic dashboard locale with RTL | [#11660](https://github.com/AstrBotDevs/AstrBot/pull/11660) | Open |
 | [page-assist](https://github.com/n4ze3m/page-assist) | Translation | Complete Arabic locale (259 missing keys, six plural forms) | [#1038](https://github.com/n4ze3m/page-assist/pull/1038) | Open |
 | [5ire](https://github.com/nanbingxyz/5ire) | Translation | Arabic UI locale (386 keys) + lang/dir, Noto Sans Arabic in own commit | [#484](https://github.com/nanbingxyz/5ire/pull/484) | Open |
 | [deepchat](https://github.com/ThinkInAIXYZ/deepchat) | RTL | Arabic UI locale ar-SA (4,745 strings, six plural forms, RTL) + Noto Sans Arabic in own commit | [#2615](https://github.com/ThinkInAIXYZ/deepchat/pull/2615) | Open |
+| [Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | Translation | Arabic docs: AI Agents section (5 pages + index), served from pages/ | [#839](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/839) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 
