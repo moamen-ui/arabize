@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **67** طلبُ دمجٍ (PR): **19** مدموج، و**46** مفتوح، و**2** مغلقٌ دون دمج.
+الإجمالي: **68** طلبُ دمجٍ (PR): **19** مدموج، و**47** مفتوح، و**2** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -72,6 +72,7 @@
 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | دعم RTL | Arabic dashboard locale with RTL | [#11660](https://github.com/AstrBotDevs/AstrBot/pull/11660) | مفتوح |
 | [page-assist](https://github.com/n4ze3m/page-assist) | ترجمة | Complete Arabic locale (259 missing keys, six plural forms) | [#1038](https://github.com/n4ze3m/page-assist/pull/1038) | مفتوح |
 | [5ire](https://github.com/nanbingxyz/5ire) | ترجمة | Arabic UI locale (386 keys) + lang/dir, Noto Sans Arabic in own commit | [#484](https://github.com/nanbingxyz/5ire/pull/484) | مفتوح |
+| [deepchat](https://github.com/ThinkInAIXYZ/deepchat) | دعم RTL | Arabic UI locale ar-SA (4,745 strings, six plural forms, RTL) + Noto Sans Arabic in own commit | [#2615](https://github.com/ThinkInAIXYZ/deepchat/pull/2615) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 

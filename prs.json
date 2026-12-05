@@ -333,5 +333,10 @@
   "repo": "nanbingxyz/5ire",
   "pr": 484,
   "what": "Arabic UI locale (386 keys) + lang/dir, Noto Sans Arabic in own commit"
+ },
+ {
+  "repo": "ThinkInAIXYZ/deepchat",
+  "pr": 2615,
+  "what": "Arabic UI locale ar-SA (4,745 strings, six plural forms, RTL) + Noto Sans Arabic in own commit"
  }
 ]
