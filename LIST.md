@@ -2,7 +2,7 @@
 
 [English](LIST.en.md) · [الرئيسية](README.md)
 
-الإجمالي: **77** طلبُ دمجٍ (PR): **24** مدموج، و**51** مفتوح، و**2** مغلقٌ دون دمج.
+الإجمالي: **78** طلبُ دمجٍ (PR): **24** مدموج، و**52** مفتوح، و**2** مغلقٌ دون دمج.
 تُحدَّث حالةُ كلِّ طلبٍ من GitHub مباشرةً بالأمر `python3 scripts/update.py`.
 
 | المشروع | النوع | التفاصيل | الـPR | الحالة |
@@ -82,6 +82,7 @@
 | [forem](https://github.com/forem/forem) | ترجمة | Arabic (ar) locale (60 files, 5,329 entries, six plural forms), registered in SUPPORTED_LOCALES | [#25134](https://github.com/forem/forem/pull/25134) | مفتوح |
 | [jan](https://github.com/janhq/jan) | ترجمة | Arabic (ar) UI locale (15 namespaces, six plural forms) + CLDR plural lookup in t() | [#9764](https://github.com/janhq/jan/pull/9764) | مفتوح |
 | [pixez-flutter](https://github.com/Notsfsssf/pixez-flutter) | ترجمة | Arabic (ar) locale (338 strings), registered in the language list | [#1464](https://github.com/Notsfsssf/pixez-flutter/pull/1464) | مفتوح |
+| [Throne](https://github.com/throneproj/Throne) | ترجمة | Arabic (ar_SA) Qt translation (4,149 messages, six plural forms) + registration | [#2230](https://github.com/throneproj/Throne/pull/2230) | مفتوح |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | ترجمة | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | مغلق |
 | [moonshine](https://github.com/moonshine-software/moonshine) | ترجمة | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | مغلق |
 

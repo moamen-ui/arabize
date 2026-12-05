@@ -383,5 +383,10 @@
   "repo": "Notsfsssf/pixez-flutter",
   "pr": 1464,
   "what": "Arabic (ar) locale (338 strings), registered in the language list"
+ },
+ {
+  "repo": "throneproj/Throne",
+  "pr": 2230,
+  "what": "Arabic (ar_SA) Qt translation (4,149 messages, six plural forms) + registration"
  }
 ]
