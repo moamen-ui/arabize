@@ -343,5 +343,10 @@
   "repo": "dair-ai/Prompt-Engineering-Guide",
   "pr": 839,
   "what": "Arabic docs: AI Agents section (5 pages + index), served from pages/"
+ },
+ {
+  "repo": "Shubhamsaboo/awesome-llm-apps",
+  "pr": 1444,
+  "what": "New agent skill arabic-text-doctor: checks and fixes hidden Arabic text problems (12 rules, offline tests)"
  }
 ]
