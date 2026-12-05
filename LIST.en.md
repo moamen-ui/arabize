@@ -2,7 +2,7 @@
 
 [العربية](LIST.md) · [Home](README.en.md)
 
-Total: **72** pull requests: **20** merged, **50** open, **2** closed without merge.
+Total: **73** pull requests: **20** merged, **51** open, **2** closed without merge.
 The state of each PR is read from GitHub by `python3 scripts/update.py`.
 
 | Project | Type | Details | PR | Status |
@@ -77,6 +77,7 @@ The state of each PR is read from GitHub by `python3 scripts/update.py`.
 | [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | Translation | New agent skill arabic-text-doctor: checks and fixes hidden Arabic text problems (12 rules, offline tests) | [#1444](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1444) | Open |
 | [solidus](https://github.com/solidusio/solidus) | Translation | Arabic (ar) locale for solidus_i18n (2,085 keys, six plural forms) | [#6784](https://github.com/solidusio/solidus/pull/6784) | Open |
 | [dawarich](https://github.com/Freika/dawarich) | Translation | Arabic translation (ar locale, six plural forms, Rails framework messages) | [#4107](https://github.com/Freika/dawarich/pull/4107) | Open |
+| [kepler.gl](https://github.com/keplergl/kepler.gl) | Translation | Arabic (ar) locale (1,120 keys, six plural forms), registered like Russian | [#4660](https://github.com/keplergl/kepler.gl/pull/4660) | Open |
 | [canvas-editor](https://github.com/Hufe921/canvas-editor) | Translation | Arabic translation | [#1533](https://github.com/Hufe921/canvas-editor/pull/1533) | Closed |
 | [moonshine](https://github.com/moonshine-software/moonshine) | Translation | Arabic language files | [#2114](https://github.com/moonshine-software/moonshine/pull/2114) | Closed |
 

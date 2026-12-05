@@ -358,5 +358,10 @@
   "repo": "Freika/dawarich",
   "pr": 4107,
   "what": "Arabic translation (ar locale, six plural forms, Rails framework messages)"
+ },
+ {
+  "repo": "keplergl/kepler.gl",
+  "pr": 4660,
+  "what": "Arabic (ar) locale (1,120 keys, six plural forms), registered like Russian"
  }
 ]
