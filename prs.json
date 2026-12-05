@@ -353,5 +353,10 @@
   "repo": "solidusio/solidus",
   "pr": 6784,
   "what": "Arabic (ar) locale for solidus_i18n (2,085 keys, six plural forms)"
+ },
+ {
+  "repo": "Freika/dawarich",
+  "pr": 4107,
+  "what": "Arabic translation (ar locale, six plural forms, Rails framework messages)"
  }
 ]
