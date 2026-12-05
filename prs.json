@@ -373,5 +373,10 @@
   "repo": "forem/forem",
   "pr": 25134,
   "what": "Arabic (ar) locale (60 files, 5,329 entries, six plural forms), registered in SUPPORTED_LOCALES"
+ },
+ {
+  "repo": "janhq/jan",
+  "pr": 9764,
+  "what": "Arabic (ar) UI locale (15 namespaces, six plural forms) + CLDR plural lookup in t()"
  }
 ]
